@@ -6,7 +6,7 @@ from datasets import load_dataset
 import ollama
 
 
-def sample_msmarco(num_samples: int, output: str, seed: int = 42):
+def sample_msmarco(num_samples: int, output: str, dim: int = 768, model: str = "embeddinggemma", seed: int = 42):
     if num_samples <= 0:
         raise ValueError("num_samples must be positive")
 
@@ -29,8 +29,9 @@ def sample_msmarco(num_samples: int, output: str, seed: int = 42):
                 continue
 
             response = ollama.embed(
-            model='embeddinggemma',
+            model=model,
             input=text,
+            dimensions=dim
             )
             embedding = response.embeddings[0]
             record = {
@@ -77,6 +78,20 @@ if __name__ == "__main__":
         help="Random seed",
     )
 
+    parser.add_argument(
+        "--dim",
+        type=int,
+        default=768,
+        help="Embedding dimension",
+    )
+
+    parser.add_argument(
+        "--model",
+        type=str,
+        default="embeddinggemma",
+        help="Embedding model to use",
+    )
+    
     args = parser.parse_args()
 
     os.makedirs("data", exist_ok=True)
@@ -87,6 +102,7 @@ if __name__ == "__main__":
     sample_msmarco(
         num_samples=args.num_samples,
         output=args.output,
+        dim=args.dim,
         seed=args.seed,
     )
 
