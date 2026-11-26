@@ -189,10 +189,10 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
-    os.makedirs("data", exist_ok=True)
+    os.makedirs("dataset_generation/data", exist_ok=True)
 
-    if not args.output.startswith("data/"):
-        args.output = os.path.join("data", args.output)
+    if not args.output.startswith("dataset_generation/data/"):
+        args.output = os.path.join("dataset_generation/data", args.output)
 
 
     if args.vector_type == 0:

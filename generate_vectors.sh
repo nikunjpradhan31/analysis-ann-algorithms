@@ -6,7 +6,7 @@
 
 set -e
 
-SAMPLE_SIZES=(1000 10000 100000)
+SAMPLE_SIZES=(1100 11000 110000)
 VECTOR_TYPES=(0 1 2)
 DUPLICATE_TYPES=(0 1 2 3)
 
@@ -26,7 +26,7 @@ for N in "${SAMPLE_SIZES[@]}"; do
                 continue
             fi
             
-            OUTPUT="data/vectors_n${N}_vt${VT}_dt${DT}.txt"
+            OUTPUT="dataset_generation/data/vectors_n${N}_vt${VT}_dt${DT}.txt"
             
             # Skip if file already exists
             if [[ -f "$OUTPUT" ]]; then
@@ -35,7 +35,7 @@ for N in "${SAMPLE_SIZES[@]}"; do
             fi
             
             echo "Generating: n=$N, vector_type=$VT, duplicates=$DT -> $OUTPUT"
-            python src/dataset_generation/generate_vectors.py \
+            python dataset_generation/generate_vectors.py \
                 -n "$N" \
                 -t "$VT" \
                 -d "$DT" \
@@ -46,4 +46,4 @@ done
 
 echo ""
 echo "All vector generation complete!"
-ls -la data/vectors_*.txt
+ls -la dataset_generation/data/vectors_*.txt
