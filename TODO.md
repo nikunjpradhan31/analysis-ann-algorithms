@@ -11,7 +11,7 @@
 
 ### Experiment F1 — Small smoke benchmark (all five algorithms)
 
-**Configuration:** N=10K, d=384, Q=100, k=10, one search thread, five timing repeats.
+**Configuration:** N=10K, d=768, Q=100, k=10, one search thread, five timing repeats.
 
 - [ ] Build each index once.
 - [ ] Run exact ground truth and validate ANN Recall@10 range `[0, 1]`.
@@ -22,7 +22,7 @@
 
 ### Experiment F2 — Hyperparameter sensitivity (primary study)
 
-**Configuration:** N=100K, d=384, Q=1K, k=10, one search thread.
+**Configuration:** N=100K, d=768, Q=1K, k=25, one search thread.
 
 | Algorithm | Build parameters to try | Search parameters to sweep |
 |---|---|---|
@@ -51,7 +51,7 @@
 
 ### Experiment F4 — Dataset-size scaling
 
-**Sizes:** N=`1K, 10K, 50K, 100K, 500K, 1M`, fixed d=384, k=10, same query pool where feasible.
+**Sizes:** N=`1K, 10K, 50K, 100K, 500K`, fixed d=768, k=10, same query pool where feasible.
 
 - [ ] Use a fixed algorithm configuration **or** a documented scaling policy, not silent per-N retuning.
 - [ ] Use sensible/valid IVF cluster counts for small N; label deviations from fixed settings.
@@ -75,7 +75,7 @@
 
 ### Experiment F6 — IVF-PQ compression trade-offs
 
-**Configuration:** N=100K, d=384, k=10.
+**Configuration:** N=100K, d=768, k=10.
 
 - [ ] Compare IVF-Flat and IVF-PQ at the same `nlist` and `nprobe` first.
 - [ ] Sweep `pq_m` and `nbits` where training data supports them.

@@ -125,16 +125,16 @@ def save_vectors_to_txt(vectors, output_file):
 
 def generate_vectors(num_samples, duplicates, vector_function, seed):
     if duplicates == 0:
-        vectors = vector_function(num_samples, dimension=128, seed=seed)
+        vectors = vector_function(num_samples, dimension=args.dimension, seed=seed)
     elif duplicates == 1:
-        vectors = generate_near_duplicate_vectors(num_samples, dimension=128, num_duplicates=num_samples // 10, vector_function=vector_function, duplicate_std=0.01, seed=seed)
+        vectors = generate_near_duplicate_vectors(num_samples, dimension=args.dimension, num_duplicates=num_samples // 10, vector_function=vector_function, duplicate_std=0.01, seed=seed)
     elif duplicates == 2:
-        vectors = generate_duplicate_vectors(num_samples, dimension=128, num_duplicates=num_samples // 10, vector_function=vector_function, seed=seed)
+        vectors = generate_duplicate_vectors(num_samples, dimension=args.dimension, num_duplicates=num_samples // 10, vector_function=vector_function, seed=seed)
     elif duplicates == 3:
         random.seed(seed)
         split = random.randint(0, num_samples)
-        vectors_duplicates = generate_duplicate_vectors(num_samples - split, dimension=128, num_duplicates=(num_samples - split) // 10, vector_function=vector_function, seed=seed)
-        vectors_near_duplicates = generate_near_duplicate_vectors(num_samples - split, dimension=128, num_duplicates=(num_samples - split) // 10, vector_function=vector_function, duplicate_std=0.01, seed=seed)
+        vectors_duplicates = generate_duplicate_vectors(num_samples - split, dimension=args.dimension, num_duplicates=(num_samples - split) // 10, vector_function=vector_function, seed=seed)
+        vectors_near_duplicates = generate_near_duplicate_vectors(num_samples - split, dimension=args.dimension, num_duplicates=(num_samples - split) // 10, vector_function=vector_function, duplicate_std=0.01, seed=seed)
         vectors = np.vstack((vectors_duplicates, vectors_near_duplicates))
     return vectors
 
@@ -185,6 +185,13 @@ if __name__ == "__main__":
         type=int,
         default=42,
         help="Random seed",
+    )
+
+    parser.add_argument(
+        "--dimension", "-dim",
+        type=int,
+        default=128,
+        help="Dimension of the vectors",
     )
 
     args = parser.parse_args()
