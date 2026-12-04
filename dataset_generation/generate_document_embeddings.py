@@ -1,46 +1,72 @@
 import argparse
 import os
 import numpy as np
-from datasets import load_dataset
-import ollama
+from datasets import load_dataset, load_from_disk
+from sentence_transformers import SentenceTransformer
 from tqdm import tqdm
 
 
-def sample_msmarco(num_samples: int, output: str, dim: int = 768, model: str = "embeddinggemma", seed: int = 42, batch_size: int = 100):
-    if num_samples <= 0:
-        raise ValueError("num_samples must be positive")
+CACHE_DIR = "dataset_generation/data/msmarco_cache"
 
-    dataset = load_dataset(
-        "BeIR/msmarco",
-        "corpus",
-        split="corpus",
-        streaming=True,
-    )
 
-    dataset = dataset.shuffle(seed=seed)
+def ensure_corpus_cached(cache_dir: str = CACHE_DIR, seed: int = 42):
+    """Download the BEIR MS MARCO corpus once and cache it locally."""
+    os.makedirs(cache_dir, exist_ok=True)
+    # Only download if not already cached.
+    if not os.listdir(cache_dir):
+        print("Downloading MS MARCO corpus (one-time)...")
+        ds = load_dataset("BeIR/msmarco", "corpus", split="corpus")
+        ds = ds.shuffle(seed=seed)
+        ds.save_to_disk(cache_dir)
+        print(f"Cached corpus to {cache_dir}")
+    else:
+        print(f"Using cached corpus at {cache_dir}")
+
+
+def iter_corpus_texts(cache_dir: str = CACHE_DIR, num_samples: int = None):
+    """Yield text passages from the cached corpus, up to num_samples."""
+    ds = load_from_disk(cache_dir)
+    count = 0
+    for row in ds:
+        text = row["text"].strip()
+        if not text:
+            continue
+        yield text
+        count += 1
+        if num_samples is not None and count >= num_samples:
+            break
+
+
+def encode_and_save(model_name: str, output: str, num_samples: int,
+                    dim: int = 768, batch_size: int = 256, seed: int = 42,
+                    cache_dir: str = CACHE_DIR, device: str = "cpu"):
+    ensure_corpus_cached(cache_dir=cache_dir, seed=seed)
+
+    model = SentenceTransformer(model_name, trust_remote_code=True, device=device)
+    model.eval()
+
+    os.makedirs(os.path.dirname(output) or ".", exist_ok=True)
 
     count = 0
     batch_texts = []
-
     with open(output, "w", encoding="utf-8") as f:
-        for row in tqdm(dataset, total=num_samples):
-            text = row["text"].strip()
-
-            if not text:
-                continue
-
+        for text in iter_corpus_texts(cache_dir=cache_dir, num_samples=num_samples):
             batch_texts.append(text)
-
             if len(batch_texts) >= batch_size:
-                response = ollama.embed(
-                    model=model,
-                    input=batch_texts,
-                    dimensions=dim
+                embeddings = model.encode(
+                    batch_texts,
+                    batch_size=batch_size,
+                    convert_to_numpy=True,
+                    normalize_embeddings=True,
+                    show_progress_bar=True,
+                    truncate_dim=dim,
                 )
-                embeddings = np.array(response.embeddings)
-                norms = np.linalg.norm(embeddings, axis=1, keepdims=True)
-                normalized = embeddings / norms
-                for embedding in normalized:
+                if embeddings.shape[1] != dim:
+                    raise ValueError(
+                        f"Model produced dimension {embeddings.shape[1]}, "
+                        f"expected {dim}. Choose a matching model or --dim."
+                    )
+                for embedding in embeddings:
                     f.write(" ".join(map(str, embedding)) + "\n")
                     count += 1
                     if count >= num_samples:
@@ -50,27 +76,26 @@ def sample_msmarco(num_samples: int, output: str, dim: int = 768, model: str = "
                     break
 
         if batch_texts and count < num_samples:
-            response = ollama.embed(
-                model=model,
-                input=batch_texts,
-                dimensions=dim
+            embeddings = model.encode(
+                batch_texts,
+                batch_size=batch_size,
+                convert_to_numpy=True,
+                normalize_embeddings=True,
+                show_progress_bar=True,
+                truncate_dim=dim,
             )
-            embeddings = np.array(response.embeddings)
-            norms = np.linalg.norm(embeddings, axis=1, keepdims=True)
-            normalized = embeddings / norms
-            for embedding in normalized:
-                f.write(" ".join(map(str, embedding)) + "\n")
-                count += 1
+            for embedding in embeddings:
                 if count >= num_samples:
                     break
+                f.write(" ".join(map(str, embedding)) + "\n")
+                count += 1
 
     print(f"Saved {count} passages to {output}")
-    return
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Sample passages from BEIR MS MARCO"
+        description="Sample passages from BEIR MS MARCO and embed locally"
     )
 
     parser.add_argument(
@@ -104,29 +129,42 @@ if __name__ == "__main__":
     parser.add_argument(
         "--model",
         type=str,
-        default="embeddinggemma",
-        help="Embedding model to use",
+        default="Qwen/Qwen3-Embedding-4B",
+        help="sentence-transformers model name",
     )
 
     parser.add_argument(
         "--batch-size",
         type=int,
-        default=64,
-        help="Batch size for embedding generation",
+        default=256,
+        help="Batch size for embedding encoding",
     )
-    
+
+    parser.add_argument(
+        "--cache-dir",
+        type=str,
+        default=CACHE_DIR,
+        help="Local cache directory for the MS MARCO corpus",
+    )
+
     args = parser.parse_args()
 
-    os.makedirs("dataset_generation/data", exist_ok=True)
+    import torch
+    device = "xpu" if torch.xpu.is_available() else "cpu"
+    print("XPU Available:", torch.xpu.is_available())
+    if torch.xpu.is_available():
+        print("Device Name:", torch.xpu.get_device_name(0))
 
     if not args.output.startswith("dataset_generation/data/"):
         args.output = os.path.join("dataset_generation/data", args.output)
 
-    sample_msmarco(
-        num_samples=args.num_samples,
+    encode_and_save(
+        model_name=args.model,
         output=args.output,
+        num_samples=args.num_samples,
         dim=args.dim,
-        seed=args.seed,
         batch_size=args.batch_size,
+        seed=args.seed,
+        cache_dir=args.cache_dir,
+        device=device
     )
-

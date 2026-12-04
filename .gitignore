@@ -2,4 +2,7 @@
 *.jsonl
 *.json
 *.csv
+*.log
+*.zip
+*.arrow
 __pycache__
