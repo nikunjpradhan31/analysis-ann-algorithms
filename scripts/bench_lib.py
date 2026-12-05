@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 import pickle
 from datetime import datetime
@@ -21,11 +22,11 @@ import faiss
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from src.index.hnsw import HNSWIndex
-from src.index.ip_flat import FlatIPIndex
-from src.index.ivf_flat import IVFFlatIndex
-from src.index.ivf_pq import IVFPQIndex
-from src.index.lsh import RandomHyperplaneLSH
+from index.hnsw import HNSWIndex
+from index.ip_flat import FlatIPIndex
+from index.ivf_flat import IVFFlatIndex
+from index.ivf_pq import IVFPQIndex
+from index.lsh import RandomHyperplaneLSH
 
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "dataset_generation", "data")
 GT_DIR = os.path.join(os.path.dirname(__file__), "..", "ground_truth")
