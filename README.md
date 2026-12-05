@@ -3,6 +3,8 @@
 Comparative benchmark of ANN algorithms (FlatIP, HNSW, random-hyperplane LSH, IVF-Flat,
 IVF-PQ) for RAG-style cosine retrieval.
 
+Primary objective: Compare exact and approximate cosine-neighbor retrieval using a reproducible, CPU-only benchmark. Quantify how recall, query latency, throughput, index build cost, memory, and scalability change with algorithm choice and hyperparameters.
+
 ## Environment
 
 ```bash
@@ -30,3 +32,5 @@ python scripts/analyze_scaling_fits.py   # power-law fits
 python scripts/analyze_tie_aware.py      # tie-aware recall on duplicates
 python scripts/make_figures.py       # writes figures/*.png from results/experiments.csv
 ```
+
+Team: Nikunj Pradhan, Isaac Rosson, Lucius Garavaglia
