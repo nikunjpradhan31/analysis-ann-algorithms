@@ -1,4 +1,4 @@
-"""F12 - Out-of-distribution queries.
+"""Out-of-distribution queries.
 
 Pairs (all d=768):
   A. DB = vt1dt1 (clustered, near-dup) holdout; queries = first 1000 rows of
@@ -10,7 +10,7 @@ Pairs (all d=768):
   D. DB = generated vt1dt1_d768 holdout; queries = first 1000 of msmarco d768
      -> synthetic DB / real queries
 
-In-distribution controls are the matching same-file holdout rows (F8/F2/F9)
+In-distribution controls are the matching same-file holdout rows (robustness / hyperparameter_sweep / real_vs_generated)
 with recall reported there; here we only run the shifted-query rows.
 """
 import os
@@ -93,7 +93,7 @@ def main():
                     lat.append((_t.perf_counter_ns() - t0) / 1000.0)
             lat = np.array(lat)
             append_row({
-                "experiment": "F12", "timestamp": datetime.now().isoformat(),
+                "experiment": "ood_queries", "timestamp": datetime.now().isoformat(),
                 "dataset": name, "dataset_path": os.path.relpath(db_path),
                 "algorithm": algo, "algorithm_params": json.dumps(params),
                 "N": db.shape[0], "D": db.shape[1], "k": 10, "Q": queries.shape[0],

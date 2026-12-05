@@ -1,4 +1,4 @@
-"""F1 - Small smoke benchmark, all five algorithms.
+"""Small smoke benchmark, all five algorithms.
 
 N~=10K (11000-row file, 1000 held out as queries), D=768, Q=1000, k=10,
 single search thread, 5 timing repeats.
@@ -20,4 +20,4 @@ if __name__ == "__main__":
         ("IVFPQ", {"dim": dim, "nlist": 100, "m": 32, "nbits": 8, "nprobe": 10}),
     ]
     for algo, params in configs:
-        run_benchmark("F1", ds, algo, params, num_runs=5, warmup=100)
+        run_benchmark("smoke", ds, algo, params, num_runs=5, warmup=100)

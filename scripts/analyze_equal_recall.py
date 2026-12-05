@@ -1,23 +1,23 @@
-"""F3 - Equal-recall comparison table from F2 results.
+"""Equal-recall comparison table from hyperparameter sweep results.
 
 For each algorithm, find the lowest-latency configuration reaching
-Recall@10 >= 0.90 and >= 0.95. Writes results/f3_equal_recall.csv."""
+Recall@10 >= 0.90 and >= 0.95. Writes results/equal_recall.csv."""
 import os
 import pandas as pd
 
 CSV = os.path.join(os.path.dirname(__file__), "..", "results", "experiments.csv")
-OUT = os.path.join(os.path.dirname(__file__), "..", "results", "f3_equal_recall.csv")
+OUT = os.path.join(os.path.dirname(__file__), "..", "results", "equal_recall.csv")
 
 
 def main():
     df = pd.read_csv(CSV)
-    f2 = df[(df.experiment == "F2") & (df.status == "success")].copy()
+    sweep = df[(df.experiment == "hyperparameter_sweep") & (df.status == "success")].copy()
     for c in ("recall", "latency_mean_us", "throughput_qps", "serialized_size_mib",
               "build_time_total_s"):
-        f2[c] = pd.to_numeric(f2[c], errors="coerce")
+        sweep[c] = pd.to_numeric(sweep[c], errors="coerce")
 
     rows = []
-    for algo, sub in f2.groupby("algorithm"):
+    for algo, sub in sweep.groupby("algorithm"):
         for thr in (0.90, 0.95):
             ok = sub[sub.recall >= thr]
             if len(ok) == 0:

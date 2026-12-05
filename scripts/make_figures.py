@@ -58,12 +58,12 @@ def frontier(points):
 
 
 def fig_recall_latency(df):
-    f2 = df[(df.experiment == "F2") & (df.status == "success")]
-    if f2.empty:
+    sw = df[(df.experiment == "hyperparameter_sweep") & (df.status == "success")]
+    if sw.empty:
         return
     fig, ax = plt.subplots(figsize=(9, 6))
     allpts = []
-    for algo, sub in f2.groupby("algorithm"):
+    for algo, sub in sw.groupby("algorithm"):
         color, marker = ALGO_STYLE.get(algo, ("black", "o"))
         ax.scatter(sub.latency_mean_us, sub.recall, c=color, marker=marker,
                    s=22, alpha=0.35, label=f"{algo} (all configs)")
@@ -82,7 +82,7 @@ def fig_recall_latency(df):
     ax.set_xscale("log")
     ax.set_xlabel("Mean single-query latency (µs, log scale)")
     ax.set_ylabel("Recall@10")
-    ax.set_title("Recall@10 vs latency — F2 hyperparameter sweep\n"
+    ax.set_title("Recall@10 vs latency — hyperparameter sweep\n"
                  "N=109000 (vt1/dt1, d=768), k=10, Q=1000, 1 thread, CPU: " + cpu)
     ax.grid(True, which="both", alpha=0.3)
     ax.legend(fontsize=8)
@@ -90,25 +90,25 @@ def fig_recall_latency(df):
 
 
 def fig_recall_qps(df):
-    f2 = df[(df.experiment == "F2") & (df.status == "success")]
-    if f2.empty:
+    sw = df[(df.experiment == "hyperparameter_sweep") & (df.status == "success")]
+    if sw.empty:
         return
     fig, ax = plt.subplots(figsize=(9, 6))
-    for algo, sub in f2.groupby("algorithm"):
+    for algo, sub in sw.groupby("algorithm"):
         color, marker = ALGO_STYLE.get(algo, ("black", "o"))
         ax.scatter(sub.throughput_qps, sub.recall, c=color, marker=marker,
                    s=22, alpha=0.5, label=algo)
     ax.set_xscale("log")
     ax.set_xlabel("Throughput (queries/s, single-thread, log scale)")
     ax.set_ylabel("Recall@10")
-    ax.set_title("Recall@10 vs QPS — F2 sweep (k=10, Q=1000, 1 thread, N=109000)")
+    ax.set_title("Recall@10 vs QPS — hyperparameter sweep (k=10, Q=1000, 1 thread, N=109000)")
     ax.grid(True, which="both", alpha=0.3)
     ax.legend()
     savefig(fig, "fig2_recall_vs_qps.png")
 
 
 def _f4(df):
-    return df[(df.experiment == "F4") & (df.status == "success")]
+    return df[(df.experiment == "n_scaling") & (df.status == "success")]
 
 
 def fig_scaling(df):
@@ -137,7 +137,7 @@ def fig_scaling(df):
 
 
 def fig_recall_vs_size(df):
-    ivf = df[(df.experiment.isin(["F2", "F6"])) &
+    ivf = df[(df.experiment.isin(["hyperparameter_sweep", "pq_compression"])) &
              (df.algorithm.isin(["IVFFlat", "IVFPQ", "FlatIP"])) &
              (df.status == "success")]
     if ivf.empty:
@@ -157,7 +157,7 @@ def fig_recall_vs_size(df):
 
 
 def fig_threads(df):
-    f7 = df[df.experiment == "F7"]
+    f7 = df[df.experiment == "threads_batch"]
     if f7.empty:
         return
     batches = sorted(f7.batch_size.dropna().unique())
@@ -187,7 +187,7 @@ def fig_threads(df):
 
 
 def fig_dim(df):
-    f5 = df[(df.experiment == "F5") & (df.status == "success")]
+    f5 = df[(df.experiment == "dim_scaling") & (df.status == "success")]
     if f5.empty:
         return
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5))
@@ -211,7 +211,7 @@ def fig_dim(df):
 
 
 def fig_robustness(df):
-    f8 = df[(df.experiment == "F8") & (df.status == "success")]
+    f8 = df[(df.experiment == "robustness") & (df.status == "success")]
     if f8.empty:
         return
     f8 = f8.copy()
@@ -242,7 +242,7 @@ def fig_robustness(df):
 
 
 def fig_k(df):
-    f11 = df[(df.experiment == "F11") & (df.status == "success")]
+    f11 = df[(df.experiment == "k_sensitivity") & (df.status == "success")]
     if f11.empty:
         return
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5))
@@ -264,7 +264,7 @@ def fig_k(df):
 
 
 def fig_real_vs_gen(df):
-    f9 = df[(df.experiment == "F9") & (df.status == "success")].copy()
+    f9 = df[(df.experiment == "real_vs_generated") & (df.status == "success")].copy()
     if f9.empty:
         return
     f9["family"] = np.where(f9.notes.str.startswith("real"), "real",
@@ -311,7 +311,7 @@ def fig_real_vs_gen(df):
 
 
 def fig_ood(df):
-    f12 = df[(df.experiment == "F12") & (df.status == "success")]
+    f12 = df[(df.experiment == "ood_queries") & (df.status == "success")]
     if f12.empty:
         return
     fig, ax = plt.subplots(figsize=(10, 5))

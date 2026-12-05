@@ -1,8 +1,8 @@
-"""F8 tie-aware analysis - duplicate datasets (dt >= 1).
+"""Tie-aware recall analysis for duplicate datasets (dt >= 1).
 
 For each duplicate-heavy dataset, compares standard recall@10 vs tie-aware
 recall@10 per algorithm (ties at the k-th boundary are not penalized), and
-reports mean number of tied items at rank k. Writes results/f8_tie_analysis.csv.
+reports mean number of tied items at rank k. Writes results/tie_analysis.csv.
 """
 from ast import List
 import os
@@ -105,7 +105,7 @@ def tie_aware_recall_at_k(
     return mean_recall, per_query_recalls, tie_info
 
 
-OUT = os.path.join(os.path.dirname(__file__), "..", "results", "f8_tie_analysis.csv")
+OUT = os.path.join(os.path.dirname(__file__), "..", "results", "tie_analysis.csv")
 
 CONFIGS = [
     ("FlatIP", {"dim": 768}),

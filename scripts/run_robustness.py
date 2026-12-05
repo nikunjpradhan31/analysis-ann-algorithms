@@ -1,4 +1,4 @@
-"""F8 - Robustness across vector type (vt: 0=normal, 1=clustered, 2=mixed) and
+"""Robustness across vector type (vt: 0=normal, 1=clustered, 2=mixed) and
 duplicate type (dt: 0=none, 1=near-duplicate, 2=exact duplicate, 3=mixed).
 
 N~=11000, D=768. Baseline parameters identical across datasets.
@@ -27,6 +27,6 @@ if __name__ == "__main__":
             n_rows = sum(1 for _ in open(ds))
             Q = 100 if n_rows <= 2000 else 1000
             for algo, params in CONFIGS:
-                run_benchmark("F8", ds, algo, params, k=10, num_queries=Q,
+                run_benchmark("robustness", ds, algo, params, k=10, num_queries=Q,
                               num_runs=3, warmup=100,
                               notes=f"vt={vt} dt={dt} Q={Q}")

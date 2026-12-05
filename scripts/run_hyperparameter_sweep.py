@@ -1,4 +1,4 @@
-"""F2 - Hyperparameter sensitivity sweep on the N~=110K d=768 vt=1/dt=1 dataset.
+"""Hyperparameter sensitivity sweep on the N~=110K d=768 vt=1/dt=1 dataset.
 
 Reuses built indexes across search-parameter values. One CSV row per
 (build, search-param) combination, written to results/experiments.csv.
@@ -13,7 +13,7 @@ from bench_lib import (prepare, build_timed, set_search_param, evaluate,
 import gc
 
 DS = data_file(110000, 1, 1, 768)
-EXP = "F2"
+EXP = "hyperparameter_sweep"
 DIM = 768
 
 def sweep():

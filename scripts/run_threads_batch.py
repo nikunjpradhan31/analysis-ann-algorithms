@@ -1,4 +1,4 @@
-"""F7 - Throughput vs thread count and batch size.
+"""Throughput vs thread count and batch size.
 
 Dataset: vectors_n110000_vt1_dt1_d768 (~109K DB after 1000-query holdout).
 Same configurations for every algorithm. QPS measured as total queries / wall
@@ -93,7 +93,7 @@ def main():
 
     for algo, params, threads, batch, qps, notes in rows:
         append_row({
-            "experiment": "F7", "timestamp": datetime.now().isoformat(),
+            "experiment": "threads_batch", "timestamp": datetime.now().isoformat(),
             "dataset": name, "dataset_path": DS,
             "algorithm": algo, "algorithm_params": json.dumps(params),
             "N": db.shape[0], "D": db.shape[1], "k": 10, "Q": q.shape[0],

@@ -1,4 +1,4 @@
-"""F10 - Full available-data sweep.
+"""Full available-data sweep.
 
 For every dataset file in dataset_generation/data (generated + msmarco):
   FlatIP + one baseline ANN (random-hyperplane LSH, bits=12, tables=8,
@@ -55,7 +55,7 @@ def main():
             if params["dim"] is None:
                 with open(path) as f:
                     params = {**params, "dim": len(f.readline().split())}
-            run_benchmark("F10", path, algo, params, k=10, num_queries=Q,
+            run_benchmark("full_sweep", path, algo, params, k=10, num_queries=Q,
                           num_runs=num_runs, warmup=warmup,
                           notes=f"rows={rows}")
 

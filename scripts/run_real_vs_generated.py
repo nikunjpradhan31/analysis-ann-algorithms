@@ -1,4 +1,4 @@
-"""F9 - Real (MS MARCO Qwen3 embeddings) vs generated vectors, matched N and D.
+"""Real (MS MARCO Qwen3 embeddings) vs generated vectors, matched N and D.
 
 Generated reference: vt=0 (normal) and vt=1 (clustered), dt=0, same N and D.
 Small files (1100 rows) use Q=100; others Q=1000.
@@ -50,5 +50,5 @@ for label, path, d in CASES:
     Q = 100 if n_rows <= 2000 else 1000
     for algo, params in BASE:
         p = {k: (d if v is None else v) for k, v in params.items()}
-        run_benchmark("F9", path, algo, p, k=10, num_queries=Q,
+        run_benchmark("real_vs_generated", path, algo, p, k=10, num_queries=Q,
                       num_runs=3, warmup=100, notes=label)

@@ -1,4 +1,4 @@
-"""F11 - k-sensitivity on vectors_n110000_vt1_dt1_d768.
+"""k-sensitivity on vectors_n110000_vt1_dt1_d768.
 k in {1,5,10,25,50,100}; same build per algorithm; recall@k and latency vs k."""
 import os
 import sys
@@ -27,7 +27,7 @@ for algo, params in CONFIGS:
     index, bi, size_mib, rss = build_timed(algo, params, db)
     set_search_param(index, algo, params)
     for k in KS:
-        evaluate("F11", DS, algo, params, bi, db, q, gt_ids, k=k,
+        evaluate("k_sensitivity", DS, algo, params, bi, db, q, gt_ids, k=k,
                  num_runs=3, warmup=100, recall_ks=(k,),
                  notes=f"recall_at_{k}", index=index, size_mib=size_mib)
     del index
