@@ -1,9 +1,7 @@
 # analysis-ann-algorithms
 
 Comparative benchmark of ANN algorithms (FlatIP, HNSW, random-hyperplane LSH, IVF-Flat,
-IVF-PQ) for RAG-style cosine retrieval. See `report/report.md` for the full write-up,
-`report/complexity_notes.md` for complexity derivations, and `results/experiments.csv`
-for every measured data point.
+IVF-PQ) for RAG-style cosine retrieval.
 
 ## Environment
 
@@ -11,9 +9,6 @@ for every measured data point.
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt   # faiss-cpu, numpy, pandas, matplotlib
 ```
-
-Datasets live in `dataset_generation/data/` (not committed; see `dataset_generation/`).
-Ground truth is computed on demand into `ground_truth/` (see `scripts/bench_lib.py:ensure_ground_truth`).
 
 ## Reproduce the benchmark suite
 
