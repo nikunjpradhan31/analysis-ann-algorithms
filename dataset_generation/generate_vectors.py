@@ -34,6 +34,8 @@ def generate_clustered_vectors(num_vectors, dimension, num_clusters=0, cluster_s
     Returns:
     np.ndarray: An array of shape (num_vectors, dimension) containing the clustered random vectors.
     """
+    if num_vectors <= 0:
+        return np.empty((0, dimension))
     rng = np.random.default_rng(seed)
 
     if num_clusters <= 0:
@@ -67,11 +69,17 @@ def generate_near_duplicate_vectors(num_vectors, dimension, num_duplicates,vecto
     Returns:
     np.ndarray: An array of shape (num_vectors, dimension) containing the random vectors with near-duplicates.
     """
+    if num_vectors <= 0:
+        return np.empty((0, dimension))
     rng = np.random.default_rng(seed)
 
     # Generate unique random vectors
     unique_vectors = vector_function(num_vectors - num_duplicates, dimension, seed=seed)
-
+    if unique_vectors.shape[0] == 0 and num_duplicates == 0:
+        return unique_vectors
+    # Ensure correct shape when slicing empty
+    if num_duplicates == 0:
+        return unique_vectors
     # Generate near-duplicate vectors
     duplicates = unique_vectors[:num_duplicates] + rng.normal(scale=duplicate_std, size=(num_duplicates, dimension))
 
@@ -94,10 +102,14 @@ def generate_duplicate_vectors(num_vectors, dimension, num_duplicates, vector_fu
     Returns:
     np.ndarray: An array of shape (num_vectors, dimension) containing the random vectors with exact duplicates.
     """
+    if num_vectors <= 0:
+        return np.empty((0, dimension))
     rng = np.random.default_rng(seed)
 
     # Generate unique random vectors
     unique_vectors = vector_function(num_vectors - num_duplicates, dimension, seed=seed)
+    if num_duplicates == 0:
+        return unique_vectors
 
     # Select some vectors to duplicate
     duplicate_indices = rng.choice(unique_vectors.shape[0], size=num_duplicates, replace=False)
@@ -124,6 +136,8 @@ def save_vectors_to_txt(vectors, output_file):
             f.write(" ".join(map(str, vector)) + "\n")
 
 def generate_vectors(num_samples, duplicates, vector_function, seed):
+    if num_samples <= 0:
+        return np.empty((0, args.dimension))
     if duplicates == 0:
         vectors = vector_function(num_samples, dimension=args.dimension, seed=seed)
     elif duplicates == 1:
@@ -133,17 +147,29 @@ def generate_vectors(num_samples, duplicates, vector_function, seed):
     elif duplicates == 3:
         random.seed(seed)
         split = random.randint(0, num_samples)
-        vectors_duplicates = generate_duplicate_vectors(num_samples - split, dimension=args.dimension, num_duplicates=(num_samples - split) // 10, vector_function=vector_function, seed=seed)
+        vectors_duplicates = generate_duplicate_vectors(split, dimension=args.dimension, num_duplicates=split // 10, vector_function=vector_function, seed=seed)
         vectors_near_duplicates = generate_near_duplicate_vectors(num_samples - split, dimension=args.dimension, num_duplicates=(num_samples - split) // 10, vector_function=vector_function, duplicate_std=0.01, seed=seed)
-        vectors = np.vstack((vectors_duplicates, vectors_near_duplicates))
+        if len(vectors_duplicates) == 0:
+            vectors = vectors_near_duplicates
+        elif len(vectors_near_duplicates) == 0:
+            vectors = vectors_duplicates
+        else:
+            vectors = np.vstack((vectors_duplicates, vectors_near_duplicates))
     return vectors
 
 def generated_mixed_vectors(num_samples, duplicates, seed):
+    if num_samples <= 0:
+        return np.empty((0, args.dimension))
     random.seed(seed)
     split = random.randint(0, num_samples)
     normal_vectors = generate_vectors(num_samples-split, duplicates=duplicates, vector_function=generate_normal_random_vectors, seed=seed)
     clustered_vectors = generate_vectors(split, duplicates=duplicates, vector_function=generate_clustered_vectors, seed=seed)
-    vectors = np.vstack((normal_vectors, clustered_vectors))
+    if len(normal_vectors) == 0:
+        vectors = clustered_vectors
+    elif len(clustered_vectors) == 0:
+        vectors = normal_vectors
+    else:
+        vectors = np.vstack((normal_vectors, clustered_vectors))
     return vectors
 
 if __name__ == "__main__":

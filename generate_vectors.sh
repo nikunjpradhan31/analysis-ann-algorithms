@@ -23,13 +23,6 @@ for N in "${SAMPLE_SIZES[@]}"; do
         echo "Generating vectors for sample size n=$N, dimension d=$D"
         for VT in "${VECTOR_TYPES[@]}"; do
             for DT in "${DUPLICATE_TYPES[@]}"; do
-                # Skip known problematic combination: mixed vectors (vt=2) with mixed duplicates (dt=3)
-                # This causes a bug in generate_vectors.py when random split is 0
-                if [[ $VT -eq 2 && $DT -eq 3 ]]; then
-                    echo "Skipping n=$N, vt=$VT, dt=$DT (known bug)"
-                    continue
-                fi
-                
                 OUTPUT="dataset_generation/data/vectors_n${N}_vt${VT}_dt${DT}_d${D}.txt"
                 
                 # Skip if file already exists
