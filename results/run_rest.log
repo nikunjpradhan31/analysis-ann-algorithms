@@ -1,0 +1,91 @@
+===== run_f11_k Thu Dec  3 09:18:38 PM CST 2026 =====
+dataset vectors_n110000_vt1_dt1_d768 (109000, 768)
+  [F11] FlatIP {'dim': 768} recall@1=1.0 lat=11664.02us
+  [F11] FlatIP {'dim': 768} recall@5=0.9998 lat=11407.07us
+  [F11] FlatIP {'dim': 768} recall@10=1.0 lat=11431.27us
+  [F11] FlatIP {'dim': 768} recall@25=1.0 lat=83967.72us
+  [F11] FlatIP {'dim': 768} recall@50=1.0 lat=12020.37us
+  [F11] FlatIP {'dim': 768} recall@100=1.0 lat=11561.64us
+  [F11] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 128} recall@1=1.0 lat=384.81us
+  [F11] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 128} recall@5=0.9984 lat=374.53us
+  [F11] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 128} recall@10=0.9911 lat=396.68us
+  [F11] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 128} recall@25=0.94152 lat=393.04us
+  [F11] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 128} recall@50=0.912 lat=424.42us
+  [F11] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 128} recall@100=0.89186 lat=493.4us
+  [F11] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@1=1.0 lat=157.39us
+  [F11] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@5=0.9966 lat=156.54us
+  [F11] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9401 lat=157.13us
+  [F11] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@25=0.48464 lat=157.27us
+  [F11] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@50=0.24532 lat=154.08us
+  [F11] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@100=0.12486 lat=159.62us
+  [F11] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@1=1.0 lat=364.91us
+  [F11] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@5=0.9978 lat=361.32us
+  [F11] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@10=0.9526 lat=368.3us
+  [F11] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@25=0.58492 lat=390.47us
+  [F11] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@50=0.37698 lat=414.8us
+  [F11] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@100=0.26501 lat=474.15us
+  [F11] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@1=0.062 lat=60.6us
+  [F11] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@5=0.4412 lat=64.54us
+  [F11] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7673 lat=72.81us
+  [F11] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@25=0.4946 lat=86.13us
+  [F11] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@50=0.2654 lat=115.74us
+  [F11] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@100=0.15924 lat=156.21us
+===== run_f12_ood Thu Dec  3 09:53:12 PM CST 2026 =====
+  pair GT clusteredDB_uniformQ: 1.0s
+[clusteredDB_uniformQ] DB=(109000, 768) Q=1000
+Traceback (most recent call last):
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f12_ood.py", line 121, in <module>
+    main()
+    ~~~~^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f12_ood.py", line 81, in main
+    index, bi, size_mib, rss = build_timed(algo, params, db)
+                               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/bench_lib.py", line 306, in build_timed
+    index, train_s, add_s, total_s = build_index(algo, p, db)
+                                     ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/bench_lib.py", line 164, in build_index
+    index.add(db)
+    ~~~~~~~~~^^^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/../src/index/ip_flat.py", line 14, in add
+    faiss.normalize_L2(vectors)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/.venv/lib/python3.13/site-packages/faiss/extra_wrappers.py", line 148, in normalize_L2
+    fvec_renorm_L2(x.shape[1], x.shape[0], swig_ptr(x))
+                                           ~~~~~~~~^^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/.venv/lib/python3.13/site-packages/faiss/swigfaiss.py", line 15879, in swig_ptr
+    return _swigfaiss.swig_ptr(a)
+           ~~~~~~~~~~~~~~~~~~~^^^
+ValueError: array is not C-contiguous
+===== run_f10_full_sweep Thu Dec  3 09:53:18 PM CST 2026 =====
+  GT msmarco_sample_11000_dim_384_qwen3_embedding: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=281.99us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.052 lat=61.45us
+SKIP msmarco_sample_11000_dim_64_qwen3_embedding.txt (rows=0)
+  [F10] FlatIP {'dim': 768} recall@10=0.002 lat=1042.62us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.002 lat=130.85us
+SKIP msmarco_sample_1100_dim_128_qwen3_embedding.txt (rows=384)
+SKIP msmarco_sample_1100_dim_384_qwen3_embedding.txt (rows=1100)
+SKIP msmarco_sample_1100_dim_64_qwen3_embedding.txt (rows=1100)
+SKIP msmarco_sample_1100_dim_768_qwen3_embedding.txt (rows=0)
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5614.05us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0765 lat=185.94us
+SKIP msmarco_sample_110_0_dim_768_qwen3_embedding.txt (rows=1100)
+  [F10] FlatIP {'dim': 384} recall@10=0.002 lat=395.95us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.001 lat=60.47us
+  GT msmarco_sample_51000_dim_384_qwen3_embedding: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=366.46us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.057 lat=61.06us
+  GT msmarco_sample_51000_dim_64_qwen3_embedding: search took 0.1s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=75.86us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1393 lat=51.02us
+SKIP msmarco_sample_51000_dim_768_qwen3_embedding.txt (rows=1024)
+Traceback (most recent call last):
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f10_full_sweep.py", line 63, in <module>
+    main()
+    ~~~~^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f10_full_sweep.py", line 45, in main
+    rows = n_rows(path)
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f10_full_sweep.py", line 37, in n_rows
+    return int(base.split("_")[0][1:])
+ValueError: invalid literal for int() with base 10: 'ectors'
+ALL_DONE

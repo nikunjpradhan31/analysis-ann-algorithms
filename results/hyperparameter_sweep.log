@@ -1,0 +1,135 @@
+  GT vectors_n110000_vt1_dt1_d768: search took 1.7s
+dataset vectors_n110000_vt1_dt1_d768: db=(109000, 768)
+  [F2] FlatIP {'dim': 768} recall@10=1.0 lat=11230.87us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 100, 'ef_search': 16} recall@10=0.6134 lat=54.13us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 100, 'ef_search': 32} recall@10=0.7661 lat=87.25us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 100, 'ef_search': 64} recall@10=0.874 lat=148.78us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 100, 'ef_search': 128} recall@10=0.9319 lat=256.19us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 100, 'ef_search': 256} recall@10=0.9559 lat=485.83us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 200, 'ef_search': 16} recall@10=0.6762 lat=59.02us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 200, 'ef_search': 32} recall@10=0.8513 lat=94.49us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 200, 'ef_search': 64} recall@10=0.938 lat=156.48us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 200, 'ef_search': 128} recall@10=0.9771 lat=267.97us
+  [F2] HNSW {'dim': 768, 'M': 8, 'ef_construction': 200, 'ef_search': 256} recall@10=0.987 lat=493.1us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 100, 'ef_search': 16} recall@10=0.8434 lat=66.91us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 100, 'ef_search': 32} recall@10=0.9199 lat=104.26us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 100, 'ef_search': 64} recall@10=0.9603 lat=172.23us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 100, 'ef_search': 128} recall@10=0.9753 lat=309.95us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 100, 'ef_search': 256} recall@10=0.977 lat=584.13us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 16} recall@10=0.9359 lat=81.66us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 32} recall@10=0.9766 lat=126.17us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9899 lat=213.96us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 128} recall@10=0.9911 lat=376.29us
+  [F2] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 256} recall@10=0.9914 lat=717.04us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 100, 'ef_search': 16} recall@10=0.9243 lat=80.93us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 100, 'ef_search': 32} recall@10=0.9637 lat=137.29us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 100, 'ef_search': 64} recall@10=0.9766 lat=232.65us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 100, 'ef_search': 128} recall@10=0.9777 lat=396.82us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 100, 'ef_search': 256} recall@10=0.9795 lat=759.63us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 200, 'ef_search': 16} recall@10=0.9883 lat=99.87us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 200, 'ef_search': 32} recall@10=0.9945 lat=157.39us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 200, 'ef_search': 64} recall@10=0.996 lat=278.22us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 200, 'ef_search': 128} recall@10=0.996 lat=522.09us
+  [F2] HNSW {'dim': 768, 'M': 32, 'ef_construction': 200, 'ef_search': 256} recall@10=0.996 lat=994.69us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 4, 'candidate_budget': 100, 'seed': 42} recall@10=0.141 lat=44.81us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 4, 'candidate_budget': 500, 'seed': 42} recall@10=0.7051 lat=228.98us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 4, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9355 lat=1821.83us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 8, 'candidate_budget': 100, 'seed': 42} recall@10=0.141 lat=42.91us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 8, 'candidate_budget': 500, 'seed': 42} recall@10=0.7051 lat=231.04us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9385 lat=1448.58us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 16, 'candidate_budget': 100, 'seed': 42} recall@10=0.141 lat=41.7us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 16, 'candidate_budget': 500, 'seed': 42} recall@10=0.7051 lat=222.6us
+  [F2] LSH {'dim': 768, 'bits': 8, 'tables': 16, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9385 lat=2302.22us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 4, 'candidate_budget': 100, 'seed': 42} recall@10=0.8727 lat=67.78us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 4, 'candidate_budget': 500, 'seed': 42} recall@10=0.9156 lat=86.11us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 4, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9156 lat=82.87us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 100, 'seed': 42} recall@10=0.8748 lat=70.38us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500, 'seed': 42} recall@10=0.9401 lat=163.94us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9401 lat=155.6us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 16, 'candidate_budget': 100, 'seed': 42} recall@10=0.8748 lat=69.26us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 16, 'candidate_budget': 500, 'seed': 42} recall@10=0.9409 lat=300.9us
+  [F2] LSH {'dim': 768, 'bits': 12, 'tables': 16, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9409 lat=335.07us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 4, 'candidate_budget': 100, 'seed': 42} recall@10=0.8819 lat=33.58us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 4, 'candidate_budget': 500, 'seed': 42} recall@10=0.8819 lat=33.29us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 4, 'candidate_budget': 2000, 'seed': 42} recall@10=0.8819 lat=33.14us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 8, 'candidate_budget': 100, 'seed': 42} recall@10=0.936 lat=57.16us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 8, 'candidate_budget': 500, 'seed': 42} recall@10=0.936 lat=57.48us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 8, 'candidate_budget': 2000, 'seed': 42} recall@10=0.936 lat=57.37us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 16, 'candidate_budget': 100, 'seed': 42} recall@10=0.9404 lat=107.12us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 16, 'candidate_budget': 500, 'seed': 42} recall@10=0.9404 lat=105.24us
+  [F2] LSH {'dim': 768, 'bits': 16, 'tables': 16, 'candidate_budget': 2000, 'seed': 42} recall@10=0.9404 lat=103.88us
+  [F2] IVFFlat {'dim': 768, 'nlist': 64, 'nprobe': 1} recall@10=0.9093 lat=198.59us
+  [F2] IVFFlat {'dim': 768, 'nlist': 64, 'nprobe': 4} recall@10=0.9486 lat=710.03us
+  [F2] IVFFlat {'dim': 768, 'nlist': 64, 'nprobe': 8} recall@10=0.9543 lat=1344.71us
+  [F2] IVFFlat {'dim': 768, 'nlist': 64, 'nprobe': 16} recall@10=0.9663 lat=2630.98us
+  [F2] IVFFlat {'dim': 768, 'nlist': 64, 'nprobe': 32} recall@10=0.9825 lat=5233.41us
+  [F2] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 1} recall@10=0.9433 lat=71.03us
+  [F2] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 4} recall@10=0.9485 lat=200.27us
+  [F2] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@10=0.9526 lat=370.05us
+  [F2] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 16} recall@10=0.9562 lat=703.97us
+  [F2] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 32} recall@10=0.9645 lat=1374.47us
+  [F2] IVFFlat {'dim': 768, 'nlist': 1024, 'nprobe': 1} recall@10=0.949 lat=83.18us
+  [F2] IVFFlat {'dim': 768, 'nlist': 1024, 'nprobe': 4} recall@10=0.9533 lat=118.81us
+  [F2] IVFFlat {'dim': 768, 'nlist': 1024, 'nprobe': 8} recall@10=0.9558 lat=163.64us
+  [F2] IVFFlat {'dim': 768, 'nlist': 1024, 'nprobe': 16} recall@10=0.9593 lat=264.16us
+  [F2] IVFFlat {'dim': 768, 'nlist': 1024, 'nprobe': 32} recall@10=0.9627 lat=435.55us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 16, 'nbits': 8, 'nprobe': 1} recall@10=0.5384 lat=35.4us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 16, 'nbits': 8, 'nprobe': 4} recall@10=0.518 lat=56.95us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 16, 'nbits': 8, 'nprobe': 8} recall@10=0.504 lat=85.49us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 16, 'nbits': 8, 'nprobe': 16} recall@10=0.495 lat=139.36us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 16, 'nbits': 8, 'nprobe': 32} recall@10=0.492 lat=252.44us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 8, 'nprobe': 1} recall@10=0.7369 lat=45.46us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 8, 'nprobe': 4} recall@10=0.7614 lat=77.7us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7609 lat=119.66us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 8, 'nprobe': 16} recall@10=0.7606 lat=204.1us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 8, 'nprobe': 32} recall@10=0.7605 lat=372.95us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 48, 'nbits': 8, 'nprobe': 1} recall@10=0.7434 lat=56.81us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 48, 'nbits': 8, 'nprobe': 4} recall@10=0.7692 lat=98.63us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 48, 'nbits': 8, 'nprobe': 8} recall@10=0.7694 lat=156.71us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 48, 'nbits': 8, 'nprobe': 16} recall@10=0.7696 lat=271.7us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 48, 'nbits': 8, 'nprobe': 32} recall@10=0.7696 lat=496.6us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 16, 'nbits': 8, 'nprobe': 1} recall@10=0.2165 lat=38.2us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 16, 'nbits': 8, 'nprobe': 4} recall@10=0.2055 lat=44.29us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 16, 'nbits': 8, 'nprobe': 8} recall@10=0.2019 lat=52.05us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 16, 'nbits': 8, 'nprobe': 16} recall@10=0.1994 lat=66.92us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 16, 'nbits': 8, 'nprobe': 32} recall@10=0.1987 lat=97.38us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 1} recall@10=0.7658 lat=46.54us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 4} recall@10=0.7673 lat=55.64us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7673 lat=66.99us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 16} recall@10=0.7673 lat=89.73us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 32} recall@10=0.7674 lat=133.56us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 48, 'nbits': 8, 'nprobe': 1} recall@10=0.7692 lat=54.25us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 48, 'nbits': 8, 'nprobe': 4} recall@10=0.7705 lat=66.62us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 48, 'nbits': 8, 'nprobe': 8} recall@10=0.7704 lat=80.86us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 48, 'nbits': 8, 'nprobe': 16} recall@10=0.7704 lat=110.96us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 48, 'nbits': 8, 'nprobe': 32} recall@10=0.7704 lat=169.37us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 16, 'nbits': 8, 'nprobe': 1} recall@10=0.7598 lat=102.4us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 16, 'nbits': 8, 'nprobe': 4} recall@10=0.7598 lat=100.06us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 16, 'nbits': 8, 'nprobe': 8} recall@10=0.7598 lat=102.46us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 16, 'nbits': 8, 'nprobe': 16} recall@10=0.7598 lat=107.63us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 16, 'nbits': 8, 'nprobe': 32} recall@10=0.7598 lat=117.06us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 8, 'nprobe': 1} recall@10=0.7719 lat=99.9us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 8, 'nprobe': 4} recall@10=0.7719 lat=103.28us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7719 lat=107.42us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 8, 'nprobe': 16} recall@10=0.7719 lat=113.56us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 8, 'nprobe': 32} recall@10=0.7719 lat=125.48us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 48, 'nbits': 8, 'nprobe': 1} recall@10=0.7732 lat=109.12us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 48, 'nbits': 8, 'nprobe': 4} recall@10=0.773 lat=113.27us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 48, 'nbits': 8, 'nprobe': 8} recall@10=0.773 lat=116.37us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 48, 'nbits': 8, 'nprobe': 16} recall@10=0.773 lat=125.26us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 48, 'nbits': 8, 'nprobe': 32} recall@10=0.773 lat=140.35us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 4, 'nprobe': 1} recall@10=0.7368 lat=75.11us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 4, 'nprobe': 4} recall@10=0.7451 lat=247.91us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 4, 'nprobe': 8} recall@10=0.744 lat=477.09us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 4, 'nprobe': 16} recall@10=0.7435 lat=924.03us
+  [F2] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 4, 'nprobe': 32} recall@10=0.7435 lat=1834.97us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 4, 'nprobe': 1} recall@10=0.7709 lat=39.08us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 4, 'nprobe': 4} recall@10=0.7721 lat=83.88us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 4, 'nprobe': 8} recall@10=0.7721 lat=148.05us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 4, 'nprobe': 16} recall@10=0.7721 lat=269.01us
+  [F2] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 4, 'nprobe': 32} recall@10=0.7721 lat=499.2us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 4, 'nprobe': 1} recall@10=0.7728 lat=76.03us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 4, 'nprobe': 4} recall@10=0.7728 lat=88.0us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 4, 'nprobe': 8} recall@10=0.7728 lat=103.89us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 4, 'nprobe': 16} recall@10=0.7728 lat=135.2us
+  [F2] IVFPQ {'dim': 768, 'nlist': 1024, 'm': 32, 'nbits': 4, 'nprobe': 32} recall@10=0.7728 lat=199.28us

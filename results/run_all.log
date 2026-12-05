@@ -1,0 +1,646 @@
+===== run_f4_scaling Thu Dec  3 08:33:25 PM CST 2026 =====
+  [F4] FlatIP {'dim': 768} recall@10=1.0 lat=59.2us
+  [F4] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=1.0 lat=48.89us
+  [F4] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.912 lat=86.65us
+  [F4] IVFFlat {'dim': 768, 'nlist': 16, 'nprobe': 8} recall@10=0.988 lat=36.76us
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F4] IVFPQ {'dim': 768, 'nlist': 16, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.842 lat=33.44us
+  [F4] FlatIP {'dim': 768} recall@10=0.9999 lat=882.61us
+  [F4] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9997 lat=128.54us
+  [F4] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9278 lat=48.31us
+  [F4] IVFFlat {'dim': 768, 'nlist': 64, 'nprobe': 8} recall@10=0.9607 lat=123.47us
+  [F4] IVFPQ {'dim': 768, 'nlist': 64, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7952 lat=42.98us
+  [F4] FlatIP {'dim': 768} recall@10=1.0 lat=10761.62us
+  [F4] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9899 lat=199.45us
+  [F4] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9401 lat=147.42us
+  [F4] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@10=0.9526 lat=367.36us
+  [F4] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7673 lat=64.78us
+  GT vectors_n510000_vt1_dt1_d768: search took 12.3s
+  [F4] FlatIP {'dim': 768} recall@10=1.0 lat=48526.96us
+  [F4] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9119 lat=277.31us
+  [F4] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9089 lat=258.35us
+  [F4] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@10=0.9461 lat=1554.23us
+  [F4] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7181 lat=152.22us
+===== run_f5_dim Thu Dec  3 08:50:05 PM CST 2026 =====
+  GT vectors_n110000_vt1_dt1_d64: search took 0.2s
+  [F5] FlatIP {'dim': 64} recall@10=1.0 lat=854.96us
+  [F5] HNSW {'dim': 64, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9997 lat=68.49us
+  [F5] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9462 lat=130.11us
+  [F5] IVFFlat {'dim': 64, 'nlist': 256, 'nprobe': 8} recall@10=0.9664 lat=42.39us
+  [F5] IVFPQ {'dim': 64, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7987 lat=38.6us
+  GT vectors_n110000_vt1_dt1_d128: search took 0.5s
+  [F5] FlatIP {'dim': 128} recall@10=1.0 lat=1965.85us
+  [F5] HNSW {'dim': 128, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9988 lat=85.71us
+  [F5] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9422 lat=119.69us
+  [F5] IVFFlat {'dim': 128, 'nlist': 256, 'nprobe': 8} recall@10=0.9576 lat=75.12us
+  [F5] IVFPQ {'dim': 128, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7716 lat=41.96us
+  GT vectors_n110000_vt1_dt1_d256: search took 1.0s
+  [F5] FlatIP {'dim': 256} recall@10=1.0 lat=3735.59us
+  [F5] HNSW {'dim': 256, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9949 lat=109.7us
+  [F5] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9358 lat=119.45us
+  [F5] IVFFlat {'dim': 256, 'nlist': 256, 'nprobe': 8} recall@10=0.9487 lat=134.83us
+  [F5] IVFPQ {'dim': 256, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7682 lat=44.21us
+  GT vectors_n110000_vt1_dt1_d384: search took 1.4s
+  [F5] FlatIP {'dim': 384} recall@10=0.9999 lat=5541.43us
+  [F5] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9929 lat=129.22us
+  [F5] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.945 lat=121.96us
+  [F5] IVFFlat {'dim': 384, 'nlist': 256, 'nprobe': 8} recall@10=0.9582 lat=183.45us
+  [F5] IVFPQ {'dim': 384, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.776 lat=46.05us
+  [F5] FlatIP {'dim': 768} recall@10=1.0 lat=10868.31us
+  [F5] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9899 lat=198.13us
+  [F5] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9401 lat=146.31us
+  [F5] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@10=0.9526 lat=369.15us
+  [F5] IVFPQ {'dim': 768, 'nlist': 256, 'm': 32, 'nbits': 8, 'nprobe': 8} recall@10=0.7673 lat=64.42us
+===== run_f6_pq Thu Dec  3 08:56:42 PM CST 2026 =====
+  [F6] IVFPQ {'dim': 768, 'nlist': 256, 'm': 48, 'nbits': 4, 'nprobe': 8} recall@10=0.771 lat=205.93us
+  [F6] IVFPQ {'dim': 768, 'nlist': 256, 'm': 48, 'nbits': 8, 'nprobe': 8} recall@10=0.7704 lat=85.5us
+  [F6] IVFPQ {'dim': 768, 'nlist': 256, 'm': 64, 'nbits': 4, 'nprobe': 8} recall@10=0.7761 lat=248.9us
+  [F6] IVFPQ {'dim': 768, 'nlist': 256, 'm': 64, 'nbits': 8, 'nprobe': 8} recall@10=0.7737 lat=79.41us
+  [F6] IVFFlat {'dim': 768, 'nlist': 256, 'nprobe': 8} recall@10=0.9526 lat=369.26us
+===== run_f8_robustness Thu Dec  3 08:57:52 PM CST 2026 =====
+  GT vectors_n11000_vt0_dt0_d768: search took 0.1s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=938.07us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.3481 lat=244.33us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0042 lat=48.67us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.2099 lat=104.07us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.0262 lat=42.1us
+  GT vectors_n11000_vt0_dt1_d768: search took 0.3s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=869.26us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.8436 lat=218.36us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1028 lat=44.75us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.299 lat=104.89us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.1237 lat=43.54us
+  GT vectors_n11000_vt0_dt2_d768: search took 0.3s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=875.36us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.4066 lat=228.98us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0144 lat=45.12us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.2298 lat=105.98us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.0428 lat=42.42us
+  GT vectors_n11000_vt0_dt3_d768: search took 0.0s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=12.16us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=1.0 lat=17.06us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0116 lat=31.76us
+  [F8] BUILD ERROR IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10}: Error in void faiss::Clustering::train_impl(faiss::idx_t, const uint8_t*, const faiss::Index*, faiss::NumericType, faiss::Index&, const float*) at /project/faiss/Clustering.cpp:108: Error: 'nx >= static_cast<idx_t>(k)' failed: Number of training points (48) should be at least as large as number of clusters (100)
+  [F8] BUILD ERROR IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10}: Error in void faiss::Clustering::train_impl(faiss::idx_t, const uint8_t*, const faiss::Index*, faiss::NumericType, faiss::Index&, const float*) at /project/faiss/Clustering.cpp:108: Error: 'nx >= static_cast<idx_t>(k)' failed: Number of training points (48) should be at least as large as number of clusters (100)
+  GT vectors_n11000_vt1_dt0_d768: search took 0.2s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=913.51us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9998 lat=132.43us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8293 lat=48.8us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.9035 lat=107.03us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.774 lat=42.47us
+  [F8] FlatIP {'dim': 768} recall@10=0.9999 lat=853.32us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9997 lat=126.54us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9278 lat=49.25us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.9616 lat=106.0us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.7944 lat=47.55us
+  GT vectors_n11000_vt1_dt2_d768: search took 0.3s
+  [F8] FlatIP {'dim': 768} recall@10=0.9999 lat=848.46us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9963 lat=125.9us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8815 lat=48.81us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.9384 lat=103.83us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.7844 lat=45.02us
+  GT vectors_n11000_vt1_dt3_d768: search took 0.0s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=12.12us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=1.0 lat=16.87us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1131 lat=34.6us
+  [F8] BUILD ERROR IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10}: Error in void faiss::Clustering::train_impl(faiss::idx_t, const uint8_t*, const faiss::Index*, faiss::NumericType, faiss::Index&, const float*) at /project/faiss/Clustering.cpp:108: Error: 'nx >= static_cast<idx_t>(k)' failed: Number of training points (48) should be at least as large as number of clusters (100)
+  [F8] BUILD ERROR IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10}: Error in void faiss::Clustering::train_impl(faiss::idx_t, const uint8_t*, const faiss::Index*, faiss::NumericType, faiss::Index&, const float*) at /project/faiss/Clustering.cpp:108: Error: 'nx >= static_cast<idx_t>(k)' failed: Number of training points (48) should be at least as large as number of clusters (100)
+  GT vectors_n11000_vt2_dt0_d768: search took 0.3s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=839.84us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9998 lat=130.12us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8512 lat=51.43us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.929 lat=110.93us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.7849 lat=42.76us
+  GT vectors_n11000_vt2_dt1_d768: search took 0.3s
+  [F8] FlatIP {'dim': 768} recall@10=1.0 lat=860.94us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9995 lat=122.26us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9186 lat=49.58us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.9568 lat=104.23us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.7857 lat=42.13us
+  GT vectors_n11000_vt2_dt2_d768: search took 0.2s
+  [F8] FlatIP {'dim': 768} recall@10=0.9999 lat=874.99us
+  [F8] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.994 lat=122.54us
+  [F8] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8879 lat=49.37us
+  [F8] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.9383 lat=103.75us
+  [F8] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.7684 lat=42.95us
+missing /home/pradhan/Programming/analysis-ann-algorithms/scripts/../dataset_generation/data/vectors_n11000_vt2_dt3_d768.txt
+===== run_f9_real_vs_gen Thu Dec  3 08:59:52 PM CST 2026 =====
+  GT msmarco_sample_1100_dim_64_qwen3_embedding: search took 0.0s
+  [F9] FlatIP {'dim': 64} recall@10=1.0 lat=13.93us
+  [F9] HNSW {'dim': 64, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.999 lat=29.82us
+  [F9] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.093 lat=33.88us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 64, 'nlist': 100, 'nprobe': 10} recall@10=0.829 lat=12.59us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 64, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.815 lat=14.8us
+  GT msmarco_sample_1100_dim_384_qwen3_embedding: search took 0.0s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=30.31us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.999 lat=37.84us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.073 lat=41.56us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.898 lat=16.86us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.748 lat=22.23us
+  GT msmarco_sample_110_0_dim_768_qwen3_embedding: search took 0.0s
+  [F9] FlatIP {'dim': 768} recall@10=1.0 lat=65.01us
+  [F9] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.999 lat=56.13us
+  [F9] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.066 lat=41.12us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.92 lat=22.7us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.717 lat=39.79us
+  GT vectors_n1100_vt0_dt0_d64: search took 0.0s
+  [F9] FlatIP {'dim': 64} recall@10=1.0 lat=13.74us
+  [F9] HNSW {'dim': 64, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.997 lat=33.48us
+  [F9] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.012 lat=32.34us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 64, 'nlist': 100, 'nprobe': 10} recall@10=0.523 lat=12.7us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 64, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.522 lat=16.06us
+  GT vectors_n1100_vt0_dt0_d384: search took 0.0s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=30.18us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.968 lat=51.07us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.004 lat=37.52us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.374 lat=16.34us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.276 lat=21.54us
+  GT vectors_n1100_vt0_dt0_d768: search took 0.0s
+  [F9] FlatIP {'dim': 768} recall@10=1.0 lat=64.36us
+  [F9] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.947 lat=74.94us
+  [F9] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.004 lat=40.6us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.353 lat=22.22us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.207 lat=37.11us
+  GT vectors_n1100_vt1_dt0_d64: search took 0.0s
+  [F9] FlatIP {'dim': 64} recall@10=1.0 lat=14.95us
+  [F9] HNSW {'dim': 64, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=1.0 lat=28.69us
+  [F9] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.839 lat=43.56us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 64, 'nlist': 100, 'nprobe': 10} recall@10=0.997 lat=13.47us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 64, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.932 lat=14.59us
+  GT vectors_n1100_vt1_dt0_d384: search took 0.0s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=28.99us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=1.0 lat=36.37us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.81 lat=42.79us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.994 lat=16.67us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.898 lat=21.65us
+  GT vectors_n1100_vt1_dt0_d768: search took 0.0s
+  [F9] FlatIP {'dim': 768} recall@10=1.0 lat=59.07us
+  [F9] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=1.0 lat=44.09us
+  [F9] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.84 lat=45.03us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+  [F9] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.981 lat=21.91us
+WARNING clustering 1000 points to 100 centroids: please provide at least 3900 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+WARNING clustering 1000 points to 256 centroids: please provide at least 9984 training points
+  [F9] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.888 lat=35.91us
+  GT msmarco_sample_11_000_dim_384_qwen3_embedding: search took 0.1s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=341.61us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9914 lat=79.99us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0717 lat=51.3us
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.8804 lat=51.34us
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.6017 lat=28.59us
+  GT msmarco_sample_11000_dim_768_qwen3_embedding: search took 0.3s
+  [F9] FlatIP {'dim': 768} recall@10=1.0 lat=900.08us
+  [F9] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9941 lat=157.91us
+  [F9] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0594 lat=51.9us
+  [F9] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.8926 lat=108.54us
+  [F9] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.5369 lat=43.37us
+  GT vectors_n11000_vt0_dt0_d384: search took 0.1s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=341.95us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.436 lat=109.64us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0071 lat=40.98us
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.2468 lat=48.5us
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.0849 lat=31.23us
+  [F9] FlatIP {'dim': 768} recall@10=1.0 lat=938.79us
+  [F9] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.3481 lat=238.05us
+  [F9] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0042 lat=44.81us
+  [F9] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.2099 lat=102.76us
+  [F9] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.0262 lat=42.17us
+  GT vectors_n11000_vt1_dt0_d384: search took 0.1s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=341.21us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=1.0 lat=65.26us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8255 lat=44.3us
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.9043 lat=48.39us
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.7834 lat=27.42us
+  [F9] FlatIP {'dim': 768} recall@10=1.0 lat=855.44us
+  [F9] HNSW {'dim': 768, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9998 lat=131.61us
+  [F9] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8293 lat=48.08us
+  [F9] IVFFlat {'dim': 768, 'nlist': 100, 'nprobe': 10} recall@10=0.9035 lat=103.25us
+  [F9] IVFPQ {'dim': 768, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.774 lat=43.02us
+  GT msmarco_sample_110_000_dim_384_qwen3_embedding: search took 1.3s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=5534.41us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9801 lat=150.37us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0765 lat=177.75us
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.92 lat=575.14us
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.5275 lat=89.1us
+  GT vectors_n110000_vt0_dt0_d384: search took 1.3s
+  [F9] FlatIP {'dim': 384} recall@10=1.0 lat=5367.03us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.0779 lat=221.74us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0084 lat=115.9us
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.2192 lat=539.33us
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.0269 lat=88.21us
+  GT vectors_n110000_vt1_dt0_d384: search took 1.4s
+  [F9] FlatIP {'dim': 384} recall@10=0.9999 lat=5391.47us
+  [F9] HNSW {'dim': 384, 'M': 16, 'ef_construction': 200, 'ef_search': 64} recall@10=0.9852 lat=149.54us
+  [F9] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8668 lat=135.48us
+  [F9] IVFFlat {'dim': 384, 'nlist': 100, 'nprobe': 10} recall@10=0.9078 lat=575.51us
+  [F9] IVFPQ {'dim': 384, 'nlist': 100, 'm': 32, 'nbits': 8, 'nprobe': 10} recall@10=0.7863 lat=95.43us
+===== run_f7_threads Thu Dec  3 09:05:53 PM CST 2026 =====
+db (109000, 768)
+FlatIP threads 1 batch 1 qps=90
+FlatIP threads 1 batch 16 qps=91
+FlatIP threads 1 batch 64 qps=91
+FlatIP threads 1 batch 256 qps=355
+FlatIP threads 2 batch 1 qps=75
+FlatIP threads 2 batch 16 qps=148
+FlatIP threads 2 batch 64 qps=147
+FlatIP threads 2 batch 256 qps=684
+FlatIP threads 4 batch 1 qps=109
+FlatIP threads 4 batch 16 qps=226
+FlatIP threads 4 batch 64 qps=226
+FlatIP threads 4 batch 256 qps=1094
+FlatIP threads 8 batch 1 qps=74
+FlatIP threads 8 batch 16 qps=255
+FlatIP threads 8 batch 64 qps=273
+FlatIP threads 8 batch 256 qps=749
+HNSW threads 1 batch 1 qps=5067
+HNSW threads 1 batch 16 qps=5210
+HNSW threads 1 batch 64 qps=5108
+HNSW threads 1 batch 256 qps=5204
+HNSW threads 2 batch 1 qps=5096
+HNSW threads 2 batch 16 qps=9673
+HNSW threads 2 batch 64 qps=9945
+HNSW threads 2 batch 256 qps=9846
+HNSW threads 4 batch 1 qps=5112
+HNSW threads 4 batch 16 qps=15449
+HNSW threads 4 batch 64 qps=16545
+HNSW threads 4 batch 256 qps=16975
+HNSW threads 8 batch 1 qps=5098
+HNSW threads 8 batch 16 qps=13666
+HNSW threads 8 batch 64 qps=15369
+HNSW threads 8 batch 256 qps=12986
+IVFFlat threads 1 batch 1 qps=2611
+IVFFlat threads 1 batch 16 qps=2694
+IVFFlat threads 1 batch 64 qps=2723
+IVFFlat threads 1 batch 256 qps=2760
+IVFFlat threads 2 batch 1 qps=2619
+IVFFlat threads 2 batch 16 qps=4783
+IVFFlat threads 2 batch 64 qps=4817
+IVFFlat threads 2 batch 256 qps=4912
+IVFFlat threads 4 batch 1 qps=2647
+IVFFlat threads 4 batch 16 qps=7166
+IVFFlat threads 4 batch 64 qps=7487
+IVFFlat threads 4 batch 256 qps=7603
+IVFFlat threads 8 batch 1 qps=2633
+IVFFlat threads 8 batch 16 qps=5016
+IVFFlat threads 8 batch 64 qps=5976
+IVFFlat threads 8 batch 256 qps=6801
+IVFPQ threads 1 batch 1 qps=17174
+IVFPQ threads 1 batch 16 qps=19502
+IVFPQ threads 1 batch 64 qps=19739
+IVFPQ threads 1 batch 256 qps=20659
+IVFPQ threads 2 batch 1 qps=18291
+IVFPQ threads 2 batch 16 qps=34893
+IVFPQ threads 2 batch 64 qps=37018
+IVFPQ threads 2 batch 256 qps=37057
+IVFPQ threads 4 batch 1 qps=18316
+IVFPQ threads 4 batch 16 qps=65649
+IVFPQ threads 4 batch 64 qps=68720
+IVFPQ threads 4 batch 256 qps=68968
+IVFPQ threads 8 batch 1 qps=18178
+IVFPQ threads 8 batch 16 qps=43121
+IVFPQ threads 8 batch 64 qps=29049
+IVFPQ threads 8 batch 256 qps=56669
+LSH batch 1 qps=6636
+LSH batch 16 qps=6646
+LSH batch 64 qps=6636
+LSH batch 256 qps=6646
+===== run_f11_k Thu Dec  3 09:16:01 PM CST 2026 =====
+  GT vectors_n110000_vt1_dt1_d768: search took 1.5s
+dataset vectors_n110000_vt1_dt1_d768 (109000, 768)
+  [F11] FlatIP {'dim': 768} recall@1=1.0 lat=11453.21us
+  [F11] FlatIP {'dim': 768} recall@5=0.9998 lat=11392.07us
+  [F11] FlatIP {'dim': 768} recall@10=1.0 lat=11348.64us

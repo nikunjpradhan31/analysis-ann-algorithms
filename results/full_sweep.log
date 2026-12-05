@@ -1,0 +1,689 @@
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=257.29us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0641 lat=52.23us
+SKIP msmarco_sample_11000_dim_64_qwen3_embedding.txt (rows=0)
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=947.17us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0594 lat=57.81us
+  GT msmarco_sample_1100_dim_128_qwen3_embedding: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=12.58us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.066 lat=33.01us
+  GT msmarco_sample_1100_dim_384_qwen3_embedding: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=28.89us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.073 lat=76.28us
+  GT msmarco_sample_1100_dim_64_qwen3_embedding: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=14.45us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.093 lat=36.35us
+SKIP msmarco_sample_1100_dim_768_qwen3_embedding.txt (rows=0)
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5588.4us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0765 lat=183.65us
+  GT msmarco_sample_110_0_dim_768_qwen3_embedding: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=59.32us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.066 lat=45.43us
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=351.8us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0717 lat=51.78us
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=344.62us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0689 lat=57.33us
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=67.26us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1393 lat=50.2us
+  GT msmarco_sample_51000_dim_768_qwen3_embedding: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=51.73us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.029 lat=42.64us
+  GT vectors_n110000_vt0_dt0_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=1935.54us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0215 lat=109.06us
+  GT vectors_n110000_vt0_dt0_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3715.39us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0128 lat=107.71us
+  GT vectors_n110000_vt0_dt0_d384: search took 1.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5537.37us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0084 lat=119.04us
+  GT vectors_n110000_vt0_dt0_d64: search took 0.9s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=899.7us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0507 lat=113.62us
+  GT vectors_n110000_vt0_dt0_d768: search took 2.8s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=11071.18us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.007 lat=137.59us
+  GT vectors_n110000_vt0_dt1_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=1813.71us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1197 lat=105.46us
+  GT vectors_n110000_vt0_dt1_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3645.59us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1123 lat=109.13us
+  GT vectors_n110000_vt0_dt1_d384: search took 1.3s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5773.82us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.107 lat=120.59us
+  GT vectors_n110000_vt0_dt1_d64: search took 0.9s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=917.74us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1498 lat=110.89us
+  GT vectors_n110000_vt0_dt1_d768: search took 2.7s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=10913.39us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1062 lat=139.88us
+  GT vectors_n110000_vt0_dt2_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=1892.98us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0318 lat=107.54us
+  GT vectors_n110000_vt0_dt2_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3786.91us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0241 lat=110.44us
+  GT vectors_n110000_vt0_dt2_d384: search took 1.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5508.32us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0192 lat=119.58us
+  GT vectors_n110000_vt0_dt2_d64: search took 0.9s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=880.42us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0616 lat=113.42us
+  GT vectors_n110000_vt0_dt2_d768: search took 2.7s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=11522.36us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0176 lat=138.34us
+  GT vectors_n110000_vt0_dt3_d128: search took 0.2s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=781.07us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2251 lat=68.7us
+  GT vectors_n110000_vt0_dt3_d256: search took 0.4s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=1708.95us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2202 lat=71.82us
+  GT vectors_n110000_vt0_dt3_d384: search took 0.6s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=2638.02us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2167 lat=78.6us
+  GT vectors_n110000_vt0_dt3_d64: search took 0.3s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=308.94us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2529 lat=71.3us
+  GT vectors_n110000_vt0_dt3_d768: search took 1.3s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=5349.03us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2134 lat=86.28us
+  GT vectors_n110000_vt1_dt0_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=1878.66us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8704 lat=113.81us
+  GT vectors_n110000_vt1_dt0_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3655.06us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8672 lat=115.51us
+  GT vectors_n110000_vt1_dt0_d384: search took 1.4s
+  [F10] FlatIP {'dim': 384} recall@10=0.9999 lat=5633.35us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8668 lat=134.34us
+  GT vectors_n110000_vt1_dt0_d64: search took 0.9s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=927.85us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8803 lat=124.48us
+  GT vectors_n110000_vt1_dt0_d768: search took 2.7s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=10847.99us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8725 lat=147.58us
+  GT vectors_n110000_vt1_dt1_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=1841.63us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9422 lat=114.0us
+  GT vectors_n110000_vt1_dt1_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3718.4us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9358 lat=117.75us
+  GT vectors_n110000_vt1_dt1_d384: search took 1.4s
+  [F10] FlatIP {'dim': 384} recall@10=0.9999 lat=5494.78us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.945 lat=127.34us
+  GT vectors_n110000_vt1_dt1_d64: search took 0.8s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=873.67us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9462 lat=117.53us
+  GT vectors_n110000_vt1_dt1_d768: search took 2.7s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=11250.98us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9401 lat=151.1us
+  GT vectors_n110000_vt1_dt2_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=1837.55us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9103 lat=114.98us
+  GT vectors_n110000_vt1_dt2_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3706.61us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9026 lat=127.66us
+  GT vectors_n110000_vt1_dt2_d384: search took 1.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5514.5us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9095 lat=129.15us
+  GT vectors_n110000_vt1_dt2_d64: search took 0.9s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=890.0us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9152 lat=122.39us
+  GT vectors_n110000_vt1_dt2_d768: search took 2.7s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=11053.02us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9042 lat=147.09us
+  GT vectors_n110000_vt1_dt3_d128: search took 0.2s
+  [F10] FlatIP {'dim': 128} recall@10=0.9998 lat=759.95us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9706 lat=83.55us
+  GT vectors_n110000_vt1_dt3_d256: search took 0.5s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=1804.03us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9688 lat=83.6us
+  GT vectors_n110000_vt1_dt3_d384: search took 0.6s
+  [F10] FlatIP {'dim': 384} recall@10=0.9999 lat=2599.3us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.972 lat=88.37us
+  GT vectors_n110000_vt1_dt3_d64: search took 0.3s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=299.86us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9739 lat=82.69us
+  GT vectors_n110000_vt1_dt3_d768: search took 1.3s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=5580.43us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9747 lat=101.7us
+  GT vectors_n110000_vt2_dt0_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=1871.79us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8775 lat=118.78us
+  GT vectors_n110000_vt2_dt0_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3603.69us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8817 lat=118.22us
+  GT vectors_n110000_vt2_dt0_d384: search took 1.3s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5561.58us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8757 lat=131.27us
+  GT vectors_n110000_vt2_dt0_d64: search took 0.9s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=890.31us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8866 lat=118.78us
+  GT vectors_n110000_vt2_dt0_d768: search took 2.7s
+  [F10] FlatIP {'dim': 768} recall@10=0.9999 lat=11038.33us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8778 lat=143.08us
+  GT vectors_n110000_vt2_dt1_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=0.9997 lat=1835.34us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9393 lat=115.31us
+  GT vectors_n110000_vt2_dt1_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3738.37us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9385 lat=120.52us
+  GT vectors_n110000_vt2_dt1_d384: search took 1.3s
+  [F10] FlatIP {'dim': 384} recall@10=0.9999 lat=5698.46us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9419 lat=131.51us
+  GT vectors_n110000_vt2_dt1_d64: search took 0.9s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=889.69us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9441 lat=125.38us
+  GT vectors_n110000_vt2_dt1_d768: search took 2.9s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=11132.41us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.938 lat=146.07us
+  GT vectors_n110000_vt2_dt2_d128: search took 0.5s
+  [F10] FlatIP {'dim': 128} recall@10=0.9998 lat=1806.6us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9053 lat=114.65us
+  GT vectors_n110000_vt2_dt2_d256: search took 0.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=3742.68us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9051 lat=117.85us
+  GT vectors_n110000_vt2_dt2_d384: search took 1.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5539.58us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.909 lat=130.21us
+  GT vectors_n110000_vt2_dt2_d64: search took 0.8s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=908.99us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9096 lat=127.4us
+  GT vectors_n110000_vt2_dt2_d768: search took 2.7s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=10468.28us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9041 lat=147.64us
+  GT vectors_n11000_vt0_dt0_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=119.08us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0167 lat=39.38us
+  GT vectors_n11000_vt0_dt0_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=245.96us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.01 lat=41.28us
+  GT vectors_n11000_vt0_dt0_d384: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=353.13us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0071 lat=42.78us
+  GT vectors_n11000_vt0_dt0_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=45.33us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0333 lat=41.01us
+  GT vectors_n11000_vt0_dt0_d768: search took 0.3s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=917.33us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0042 lat=48.94us
+  GT vectors_n11000_vt0_dt1_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=120.18us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1162 lat=40.7us
+  GT vectors_n11000_vt0_dt1_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=230.72us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.109 lat=42.59us
+  GT vectors_n11000_vt0_dt1_d384: search took 0.2s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=364.69us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1062 lat=44.9us
+  GT vectors_n11000_vt0_dt1_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=50.82us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1309 lat=41.46us
+  GT vectors_n11000_vt0_dt1_d768: search took 0.3s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=919.72us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1028 lat=47.53us
+  GT vectors_n11000_vt0_dt2_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=120.5us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0281 lat=40.55us
+  GT vectors_n11000_vt0_dt2_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=229.31us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0206 lat=44.14us
+  GT vectors_n11000_vt0_dt2_d384: search took 0.2s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=346.04us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.018 lat=41.48us
+  GT vectors_n11000_vt0_dt2_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=45.55us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0424 lat=40.17us
+  GT vectors_n11000_vt0_dt2_d768: search took 0.2s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=898.24us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0144 lat=46.09us
+  GT vectors_n11000_vt0_dt3_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=10.62us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0166 lat=29.03us
+  GT vectors_n11000_vt0_dt3_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=11.08us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0125 lat=30.26us
+  GT vectors_n11000_vt0_dt3_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=11.41us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0144 lat=31.11us
+  GT vectors_n11000_vt0_dt3_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=10.09us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0177 lat=28.21us
+  GT vectors_n11000_vt0_dt3_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=13.34us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0116 lat=32.7us
+  GT vectors_n11000_vt1_dt0_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=121.08us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8191 lat=43.14us
+  GT vectors_n11000_vt1_dt0_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=227.73us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8302 lat=44.88us
+  GT vectors_n11000_vt1_dt0_d384: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=350.54us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8255 lat=45.19us
+  GT vectors_n11000_vt1_dt0_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=47.33us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8342 lat=40.88us
+  GT vectors_n11000_vt1_dt0_d768: search took 0.2s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=908.5us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8293 lat=49.86us
+  GT vectors_n11000_vt1_dt1_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=116.28us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9263 lat=43.54us
+  GT vectors_n11000_vt1_dt1_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=228.54us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9255 lat=43.64us
+  GT vectors_n11000_vt1_dt1_d384: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=352.0us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9231 lat=48.18us
+  GT vectors_n11000_vt1_dt1_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=48.58us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9228 lat=41.85us
+  GT vectors_n11000_vt1_dt1_d768: search took 0.3s
+  [F10] FlatIP {'dim': 768} recall@10=0.9999 lat=898.69us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9278 lat=51.04us
+  GT vectors_n11000_vt1_dt2_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=0.9999 lat=115.93us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8779 lat=44.53us
+  GT vectors_n11000_vt1_dt2_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=227.2us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.877 lat=42.63us
+  GT vectors_n11000_vt1_dt2_d384: search took 0.2s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=367.84us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.876 lat=46.63us
+  GT vectors_n11000_vt1_dt2_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=49.4us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.87 lat=40.58us
+  GT vectors_n11000_vt1_dt2_d768: search took 0.3s
+  [F10] FlatIP {'dim': 768} recall@10=0.9999 lat=917.37us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8815 lat=50.98us
+  GT vectors_n11000_vt1_dt3_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=10.16us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1165 lat=31.11us
+  GT vectors_n11000_vt1_dt3_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=10.71us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1149 lat=32.51us
+  GT vectors_n11000_vt1_dt3_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=10.99us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1206 lat=33.64us
+  GT vectors_n11000_vt1_dt3_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=10.13us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1259 lat=30.7us
+  GT vectors_n11000_vt1_dt3_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=12.74us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1131 lat=35.16us
+  GT vectors_n11000_vt2_dt0_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=0.9999 lat=120.02us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8545 lat=42.78us
+  GT vectors_n11000_vt2_dt0_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=229.9us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8652 lat=43.77us
+  GT vectors_n11000_vt2_dt0_d384: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=352.9us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8517 lat=46.96us
+  GT vectors_n11000_vt2_dt0_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=48.87us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8518 lat=42.75us
+  GT vectors_n11000_vt2_dt0_d768: search took 0.3s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=922.92us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8512 lat=50.72us
+  GT vectors_n11000_vt2_dt1_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=0.9998 lat=119.72us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9106 lat=43.54us
+  GT vectors_n11000_vt2_dt1_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=232.37us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9095 lat=44.87us
+  GT vectors_n11000_vt2_dt1_d384: search took 0.2s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=356.63us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.91 lat=47.3us
+  GT vectors_n11000_vt2_dt1_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=46.55us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9137 lat=41.76us
+  GT vectors_n11000_vt2_dt1_d768: search took 0.2s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=902.7us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9186 lat=52.9us
+  GT vectors_n11000_vt2_dt2_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=120.5us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8893 lat=44.38us
+  GT vectors_n11000_vt2_dt2_d256: search took 0.1s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=231.36us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8863 lat=46.19us
+  GT vectors_n11000_vt2_dt2_d384: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=374.62us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8875 lat=47.87us
+  GT vectors_n11000_vt2_dt2_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=50.14us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8961 lat=41.32us
+  GT vectors_n11000_vt2_dt2_d768: search took 0.2s
+  [F10] FlatIP {'dim': 768} recall@10=0.9999 lat=928.96us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8879 lat=52.29us
+  GT vectors_n1100_vt0_dt0_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=18.3us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.01 lat=36.47us
+  GT vectors_n1100_vt0_dt0_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=22.62us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.009 lat=36.74us
+  GT vectors_n1100_vt0_dt0_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=32.92us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.004 lat=37.62us
+  GT vectors_n1100_vt0_dt0_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=14.01us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.012 lat=32.38us
+  GT vectors_n1100_vt0_dt0_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=62.63us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.004 lat=39.23us
+  GT vectors_n1100_vt0_dt1_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=16.6us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.109 lat=37.09us
+  GT vectors_n1100_vt0_dt1_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=24.9us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.106 lat=37.12us
+  GT vectors_n1100_vt0_dt1_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=33.94us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.105 lat=38.54us
+  GT vectors_n1100_vt0_dt1_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=14.02us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.115 lat=32.49us
+  GT vectors_n1100_vt0_dt1_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=66.26us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.102 lat=41.89us
+  GT vectors_n1100_vt0_dt2_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=16.99us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.021 lat=40.57us
+  GT vectors_n1100_vt0_dt2_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=24.61us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.018 lat=42.2us
+  GT vectors_n1100_vt0_dt2_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=33.85us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.016 lat=38.28us
+  GT vectors_n1100_vt0_dt2_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=14.67us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.023 lat=39.97us
+  GT vectors_n1100_vt0_dt2_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=59.35us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.013 lat=39.55us
+  GT vectors_n1100_vt0_dt3_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=21.36us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.209 lat=38.52us
+  GT vectors_n1100_vt0_dt3_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=35.19us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.204 lat=38.71us
+  GT vectors_n1100_vt0_dt3_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=46.24us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.199 lat=43.51us
+  GT vectors_n1100_vt0_dt3_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=18.09us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.214 lat=38.71us
+  GT vectors_n1100_vt0_dt3_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=125.58us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.199 lat=42.65us
+  GT vectors_n1100_vt1_dt0_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=18.6us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.793 lat=40.28us
+  GT vectors_n1100_vt1_dt0_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=22.07us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.851 lat=42.77us
+  GT vectors_n1100_vt1_dt0_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=32.91us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.81 lat=42.12us
+  GT vectors_n1100_vt1_dt0_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=13.96us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.839 lat=36.97us
+  GT vectors_n1100_vt1_dt0_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=59.84us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.84 lat=52.12us
+  GT vectors_n1100_vt1_dt1_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=17.72us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.943 lat=45.1us
+  GT vectors_n1100_vt1_dt1_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=25.24us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.943 lat=41.7us
+  GT vectors_n1100_vt1_dt1_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=32.34us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.942 lat=43.39us
+  GT vectors_n1100_vt1_dt1_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=16.06us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.899 lat=43.98us
+  GT vectors_n1100_vt1_dt1_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=61.91us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.912 lat=45.66us
+  GT vectors_n1100_vt1_dt2_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=17.35us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.888 lat=40.73us
+  GT vectors_n1100_vt1_dt2_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=24.05us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.925 lat=46.39us
+  GT vectors_n1100_vt1_dt2_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=31.26us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.914 lat=43.58us
+  GT vectors_n1100_vt1_dt2_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=13.83us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.82 lat=35.67us
+  GT vectors_n1100_vt1_dt2_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=67.79us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.859 lat=47.02us
+  GT vectors_n1100_vt1_dt3_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=18.81us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.976 lat=47.67us
+  GT vectors_n1100_vt1_dt3_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=35.78us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.969 lat=46.64us
+  GT vectors_n1100_vt1_dt3_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=45.38us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.973 lat=117.78us
+  GT vectors_n1100_vt1_dt3_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=16.77us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.971 lat=43.44us
+  GT vectors_n1100_vt1_dt3_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=116.84us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.967 lat=51.19us
+  GT vectors_n1100_vt2_dt0_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=17.47us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.203 lat=37.27us
+  GT vectors_n1100_vt2_dt0_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=25.88us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.201 lat=37.51us
+  GT vectors_n1100_vt2_dt0_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=31.63us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.194 lat=38.44us
+  GT vectors_n1100_vt2_dt0_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=14.5us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.211 lat=33.53us
+  GT vectors_n1100_vt2_dt0_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=62.52us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.198 lat=42.25us
+  GT vectors_n1100_vt2_dt1_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=18.88us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.259 lat=38.43us
+  GT vectors_n1100_vt2_dt1_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=27.32us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.269 lat=39.41us
+  GT vectors_n1100_vt2_dt1_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=32.6us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.262 lat=40.64us
+  GT vectors_n1100_vt2_dt1_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=14.49us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.271 lat=35.04us
+  GT vectors_n1100_vt2_dt1_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=59.94us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.259 lat=43.94us
+  GT vectors_n1100_vt2_dt2_d128: search took 0.0s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=17.65us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.194 lat=37.35us
+  GT vectors_n1100_vt2_dt2_d256: search took 0.0s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=27.85us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2 lat=39.65us
+  GT vectors_n1100_vt2_dt2_d384: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=32.9us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2 lat=39.35us
+  GT vectors_n1100_vt2_dt2_d64: search took 0.0s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=14.91us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.21 lat=33.61us
+  GT vectors_n1100_vt2_dt2_d768: search took 0.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=58.09us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.196 lat=40.87us
+  GT vectors_n510000_vt0_dt0_d128: search took 2.3s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=8972.37us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0119 lat=166.67us
+  GT vectors_n510000_vt0_dt0_d256: search took 4.4s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=17117.64us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0055 lat=181.77us
+  GT vectors_n510000_vt0_dt0_d384: search took 6.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=25235.75us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0037 lat=212.9us
+  GT vectors_n510000_vt0_dt0_d64: search took 4.3s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=4564.75us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0218 lat=144.29us
+  GT vectors_n510000_vt0_dt0_d768: search took 12.5s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=50236.45us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.003 lat=263.8us
+  GT vectors_n510000_vt0_dt1_d128: search took 2.3s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=8861.5us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1106 lat=162.11us
+  GT vectors_n510000_vt0_dt1_d256: search took 4.4s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=16981.59us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1053 lat=185.42us
+  GT vectors_n510000_vt0_dt1_d384: search took 6.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=25103.81us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1033 lat=209.48us
+  GT vectors_n510000_vt0_dt1_d64: search took 4.4s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=4532.87us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1199 lat=146.8us
+  GT vectors_n510000_vt0_dt1_d768: search took 12.5s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=49833.4us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1026 lat=255.54us
+  GT vectors_n510000_vt0_dt2_d128: search took 2.3s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=8857.38us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0224 lat=161.68us
+  GT vectors_n510000_vt0_dt2_d256: search took 4.4s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=16983.41us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.017 lat=185.95us
+  GT vectors_n510000_vt0_dt2_d384: search took 6.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=25056.74us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0149 lat=207.87us
+  GT vectors_n510000_vt0_dt2_d64: search took 4.2s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=4240.68us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0326 lat=140.91us
+  GT vectors_n510000_vt0_dt2_d768: search took 12.8s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=47368.94us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0143 lat=253.41us
+  GT vectors_n510000_vt0_dt3_d128: search took 1.6s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=6118.85us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2218 lat=164.42us
+  GT vectors_n510000_vt0_dt3_d256: search took 2.9s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=11868.31us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2177 lat=198.28us
+  GT vectors_n510000_vt0_dt3_d384: search took 4.5s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=17417.6us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.215 lat=224.82us
+  GT vectors_n510000_vt0_dt3_d64: search took 3.2s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=3048.38us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2356 lat=149.82us
+  GT vectors_n510000_vt0_dt3_d768: search took 8.6s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=33579.25us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.2152 lat=269.34us
+  GT vectors_n510000_vt1_dt0_d128: search took 2.3s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=8931.13us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8056 lat=212.98us
+  GT vectors_n510000_vt1_dt0_d256: search took 4.3s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=17084.74us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8267 lat=192.0us
+  GT vectors_n510000_vt1_dt0_d384: search took 6.5s
+  [F10] FlatIP {'dim': 384} recall@10=0.9999 lat=25071.18us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8269 lat=209.95us
+  GT vectors_n510000_vt1_dt0_d64: search took 4.4s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=4429.17us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.7806 lat=146.27us
+  GT vectors_n510000_vt1_dt0_d768: search took 12.5s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=49117.82us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8378 lat=260.33us
+  GT vectors_n510000_vt1_dt1_d128: search took 2.2s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=8909.08us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.872 lat=160.88us
+  GT vectors_n510000_vt1_dt1_d256: search took 4.3s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=17125.43us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.897 lat=188.78us
+  GT vectors_n510000_vt1_dt1_d384: search took 6.3s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=26694.09us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9031 lat=211.56us
+  GT vectors_n510000_vt1_dt1_d64: search took 4.5s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=4586.54us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8536 lat=143.86us
+  GT vectors_n510000_vt1_dt1_d768: search took 12.6s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=58055.67us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9089 lat=390.29us
+  GT vectors_n510000_vt1_dt2_d128: search took 3.4s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=10594.09us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8357 lat=221.17us
+  GT vectors_n510000_vt1_dt2_d256: search took 6.6s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=20374.13us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8609 lat=250.38us
+  GT vectors_n510000_vt1_dt2_d384: search took 9.6s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=30782.53us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8649 lat=288.63us
+  GT vectors_n510000_vt1_dt2_d64: search took 5.3s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=5352.96us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8192 lat=204.17us
+  GT vectors_n510000_vt1_dt2_d768: search took 18.8s
+  [F10] FlatIP {'dim': 768} recall@10=0.9999 lat=61361.66us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8729 lat=381.51us
+  GT vectors_n510000_vt1_dt3_d128: search took 2.4s
+  [F10] FlatIP {'dim': 128} recall@10=0.9998 lat=7227.52us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9571 lat=236.0us
+  GT vectors_n510000_vt1_dt3_d256: search took 4.4s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=14620.7us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9674 lat=265.06us
+  GT vectors_n510000_vt1_dt3_d384: search took 6.7s
+  [F10] FlatIP {'dim': 384} recall@10=0.9999 lat=20839.73us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9638 lat=316.28us
+  GT vectors_n510000_vt1_dt3_d64: search took 3.5s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=3645.65us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9446 lat=217.48us
+  GT vectors_n510000_vt1_dt3_d768: search took 12.9s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=41089.32us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9633 lat=375.97us
+  GT vectors_n510000_vt2_dt0_d128: search took 3.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=10633.61us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.838 lat=226.76us
+  GT vectors_n510000_vt2_dt0_d256: search took 6.5s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=20543.47us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8586 lat=259.35us
+  GT vectors_n510000_vt2_dt0_d384: search took 9.6s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=30952.01us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.852 lat=298.92us
+  GT vectors_n510000_vt2_dt0_d64: search took 5.1s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=5379.67us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8225 lat=219.43us
+  GT vectors_n510000_vt2_dt0_d768: search took 19.0s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=60487.33us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8563 lat=357.11us
+  GT vectors_n510000_vt2_dt1_d128: search took 3.4s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=10423.43us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9037 lat=220.03us
+  GT vectors_n510000_vt2_dt1_d256: search took 6.7s
+  [F10] FlatIP {'dim': 256} recall@10=1.0 lat=20645.09us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9226 lat=250.56us
+  GT vectors_n510000_vt2_dt1_d384: search took 9.6s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=30378.38us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.9174 lat=286.3us
+  GT vectors_n510000_vt2_dt1_d64: search took 5.2s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=5223.92us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8783 lat=210.17us
+  GT vectors_n510000_vt2_dt1_d768: search took 18.8s
+  [F10] FlatIP {'dim': 768} recall@10=0.9999 lat=59829.46us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.919 lat=386.33us
+  GT vectors_n510000_vt2_dt2_d128: search took 3.5s
+  [F10] FlatIP {'dim': 128} recall@10=1.0 lat=10839.61us
+  [F10] LSH {'dim': 128, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.867 lat=220.68us
+  GT vectors_n510000_vt2_dt2_d256: search took 6.8s
+  [F10] FlatIP {'dim': 256} recall@10=0.9999 lat=20487.72us
+  [F10] LSH {'dim': 256, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8882 lat=255.82us
+  GT vectors_n510000_vt2_dt2_d384: search took 9.6s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=31738.65us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8825 lat=311.23us
+  GT vectors_n510000_vt2_dt2_d64: search took 5.2s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=5325.86us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8375 lat=206.55us
+  GT vectors_n510000_vt2_dt2_d768: search took 18.8s
+  [F10] FlatIP {'dim': 768} recall@10=0.9999 lat=60911.28us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.8815 lat=370.73us

@@ -1,0 +1,65 @@
+===== run_f12_ood Thu Dec  3 10:01:00 PM CST 2026 =====
+  pair GT clusteredDB_uniformQ: 1.0s
+[clusteredDB_uniformQ] DB=(109000, 768) Q=1000
+  [clusteredDB_uniformQ] FlatIP recall@10=0.9998 lat=10871us
+  [clusteredDB_uniformQ] HNSW recall@10=0.9830 lat=205us
+  [clusteredDB_uniformQ] LSH recall@10=0.8988 lat=151us
+  [clusteredDB_uniformQ] IVFFlat recall@10=0.9101 lat=369us
+  [clusteredDB_uniformQ] IVFPQ recall@10=0.7727 lat=67us
+  pair GT uniformDB_clusteredQ: 2.7s
+[uniformDB_clusteredQ] DB=(109000, 768) Q=1000
+  [uniformDB_clusteredQ] FlatIP recall@10=0.9959 lat=11114us
+  [uniformDB_clusteredQ] HNSW recall@10=0.4344 lat=355us
+  [uniformDB_clusteredQ] LSH recall@10=0.1944 lat=140us
+  [uniformDB_clusteredQ] IVFFlat recall@10=0.2620 lat=386us
+  [uniformDB_clusteredQ] IVFPQ recall@10=0.1927 lat=67us
+  pair GT realDB_syntheticQ: 0.3s
+[realDB_syntheticQ] DB=(11000, 768) Q=1000
+  [realDB_syntheticQ] FlatIP recall@10=1.0000 lat=1023us
+  [realDB_syntheticQ] HNSW recall@10=0.6519 lat=199us
+  [realDB_syntheticQ] LSH recall@10=0.0050 lat=48us
+  [realDB_syntheticQ] IVFFlat recall@10=0.3566 lat=56us
+  [realDB_syntheticQ] IVFPQ recall@10=0.1267 lat=48us
+  pair GT syntheticDB_realQ: 2.7s
+[syntheticDB_realQ] DB=(109000, 768) Q=1000
+  [syntheticDB_realQ] FlatIP recall@10=1.0000 lat=11024us
+  [syntheticDB_realQ] HNSW recall@10=0.1622 lat=228us
+  [syntheticDB_realQ] LSH recall@10=0.0073 lat=136us
+  [syntheticDB_realQ] IVFFlat recall@10=0.1414 lat=364us
+  [syntheticDB_realQ] IVFPQ recall@10=0.0118 lat=70us
+===== run_f10_full_sweep Thu Dec  3 10:10:01 PM CST 2026 =====
+  GT msmarco_sample_11000_dim_384_qwen3_embedding: search took 0.0s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=252.74us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0641 lat=53.24us
+SKIP msmarco_sample_11000_dim_64_qwen3_embedding.txt (rows=0)
+  GT msmarco_sample_11000_dim_768_qwen3_embedding: search took 0.3s
+  [F10] FlatIP {'dim': 768} recall@10=1.0 lat=948.84us
+  [F10] LSH {'dim': 768, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0594 lat=56.13us
+SKIP msmarco_sample_1100_dim_128_qwen3_embedding.txt (rows=384)
+SKIP msmarco_sample_1100_dim_384_qwen3_embedding.txt (rows=1100)
+SKIP msmarco_sample_1100_dim_64_qwen3_embedding.txt (rows=1100)
+SKIP msmarco_sample_1100_dim_768_qwen3_embedding.txt (rows=0)
+  GT msmarco_sample_110_000_dim_384_qwen3_embedding: search took 1.4s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=5599.65us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0765 lat=185.29us
+SKIP msmarco_sample_110_0_dim_768_qwen3_embedding.txt (rows=1100)
+  GT msmarco_sample_11_000_dim_384_qwen3_embedding: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=346.31us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0717 lat=53.55us
+  GT msmarco_sample_51000_dim_384_qwen3_embedding: search took 0.1s
+  [F10] FlatIP {'dim': 384} recall@10=1.0 lat=313.07us
+  [F10] LSH {'dim': 384, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.0689 lat=55.83us
+  GT msmarco_sample_51000_dim_64_qwen3_embedding: search took 0.1s
+  [F10] FlatIP {'dim': 64} recall@10=1.0 lat=79.23us
+  [F10] LSH {'dim': 64, 'bits': 12, 'tables': 8, 'candidate_budget': 500} recall@10=0.1393 lat=51.43us
+SKIP msmarco_sample_51000_dim_768_qwen3_embedding.txt (rows=1024)
+Traceback (most recent call last):
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f10_full_sweep.py", line 63, in <module>
+    main()
+    ~~~~^^
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f10_full_sweep.py", line 45, in main
+    rows = n_rows(path)
+  File "/home/pradhan/Programming/analysis-ann-algorithms/scripts/run_f10_full_sweep.py", line 37, in n_rows
+    return int(base.split("_")[0][1:])
+ValueError: invalid literal for int() with base 10: 'ectors'
+ALL_DONE

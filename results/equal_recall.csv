@@ -1,0 +1,11 @@
+algorithm,recall_target,status,recall,latency_mean_us,p95_us,qps,build_time_total_s,serialized_size_mib,params
+FlatIP,0.9,achieved,1.0,11230.87,11990.59,89.04,0.1694,319.336,"{""dim"": 768}"
+FlatIP,0.95,achieved,1.0,11230.87,11990.59,89.04,0.1694,319.336,"{""dim"": 768}"
+HNSW,0.9,achieved,0.9243,80.93,115.02,12356.59,48.2447,347.635,"{""dim"": 768, ""M"": 32, ""ef_construction"": 100, ""ef_search"": 16}"
+HNSW,0.95,achieved,0.9883,99.87,137.26,10013.43,111.9131,347.635,"{""dim"": 768, ""M"": 32, ""ef_construction"": 200, ""ef_search"": 16}"
+IVFFlat,0.9,achieved,0.9433,71.03,82.05,14078.13,5.5092,320.9196,"{""dim"": 768, ""nlist"": 256, ""nprobe"": 1}"
+IVFFlat,0.95,achieved,0.9533,118.81,133.29,8416.83,22.0341,323.1755,"{""dim"": 768, ""nlist"": 1024, ""nprobe"": 4}"
+IVFPQ,0.9,not achieved,,,,,,,
+IVFPQ,0.95,not achieved,,,,,,,
+LSH,0.9,achieved,0.936,57.16,67.42,17495.04,0.4588,4.8057,"{""dim"": 768, ""bits"": 16, ""tables"": 8, ""candidate_budget"": 100, ""seed"": 42}"
+LSH,0.95,not achieved,,,,,,,
